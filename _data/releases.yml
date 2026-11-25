@@ -1,5 +1,177 @@
 # リリースノートの正本。X の告知（8/21 アップデート予告①〜⑦・公開時の投稿）の事実を、機能ごとに整理し直して書く。
 # 1項目 = 右の枠に出す画面1つ。画像・動画は site.release_media_base/<id>/ に置く。
+- id: "v1-4-7"
+  kind: release
+  version: "1.4.7"
+  date: "2026-11-27"
+  ja:
+    title: "INFINITASの記録取り込み・ライバル通知などに対応"
+    sections:
+      - heading: "beatmania IIDX"
+        items:
+          - title: "INFINITASの記録を取り込み"
+            games: [IIDX]
+            desc: "INFINITASの記録を取り込めるようにしました！"
+            list:
+              - "同期画面で「IIDX」→「INFINITAS」→「全曲（CSV）」を選ぶと取り込めます（INFプレミアムパスの有効期間中のみ）"
+              - "ホームのNOTES RADARは、ACとINFを切り替えて確認できます"
+              - "楽曲一覧ではAC・INF・両方の記録を選んで表示できます"
+              - "楽曲詳細では、ACとINFの両方の記録を確認できます"
+              - "フレンド・課題・スコアタもACとINFの記録に対応しました"
+            media: {type: video, src: 261127-v147inf-iidx-infinitas-ac-inf.mp4, poster: 261127-v147inf-iidx-infinitas-ac-inf.jpg}
+      - heading: "フレンド・通知"
+        items:
+          - title: "ライバルにスコアを抜かれたら通知"
+            desc: "ライバルに登録したフレンドにスコアを抜かれた際、通知を受け取れるようにしました！"
+            list:
+              - "通知はアプリ内通知・プッシュ通知の両方を選択できます"
+              - "通知には、抜かれた譜面数が表示され、タップすると内訳が確認出来ます"
+              - "**初期設定はオフ**です。設定の「通知」からオンにしてください"
+            media: {type: video, src: 261127-v147rival.mp4, poster: 261127-v147rival.jpg}
+      - heading: "Tier表"
+        items:
+          - title: "自分の達成状況を載せずに画像を共有"
+            desc: "Tier表を、自分の記録を表示しない状態で画像にできるようにしました！\n共有画面の「自分の記録を反映する」を「なし」にすると、達成状況のないTier表をそのまま共有できます。"
+            media: {type: video, src: 261127-v147tiershare-tier.mp4, poster: 261127-v147tiershare-tier.jpg}
+      - heading: "軽微な改善と修正"
+        items:
+          - title: "機能改善"
+            list:
+              - "Tier表の「未達成のみ」の絞り込みと、開いている機種の選択を共有画像にも反映するようにしました"
+              - "[IIDX] フレンド画面から公式サイトのライバル登録を開けるようにしました"
+          - title: "不具合修正"
+            list:
+              - "[SDVX] プレミアムコースのCSV同期が毎回全曲取得になり、数十分かかる不具合を修正しました"
+              - "[DDR, SDVX] 全レベルを同期した際、選択していないレベルの変化まで「今日の成果」に表示される不具合を修正しました"
+              - "e-amusementパスの変更後に同期できなくなる不具合を修正しました"
+              - "同期中に再ログインした場合も、同じKONAMI IDであることを確認してから記録を取得するようにしました"
+              - "[GITADORA] 同期の再開位置をアカウントごとに管理するように修正しました"
+  en:
+    title: "Import INFINITAS records, rival alerts, and more"
+    sections:
+      - heading: "beatmania IIDX"
+        items:
+          - title: "Import INFINITAS records"
+            games: [IIDX]
+            desc: "You can now import your INFINITAS records!"
+            list:
+              - "On the Sync screen, choose \"IIDX\" → \"INFINITAS\" → \"All (CSV)\" to import (only while your INF Premium Pass is active)"
+              - "NOTES RADAR on Home can switch between AC and INF"
+              - "The song list can show AC, INF, or both"
+              - "Song details show both your AC and INF records"
+              - "Friends, challenge songs, and Score Attacks now support both AC and INF records"
+            media: {type: video, src: 261127-v147inf-iidx-infinitas-ac-inf.mp4, poster: 261127-v147inf-iidx-infinitas-ac-inf.jpg}
+      - heading: "Friends & notifications"
+        items:
+          - title: "Get notified when a rival beats your score"
+            desc: "You can now get a notification when a friend you've set as a rival beats your score!"
+            list:
+              - "Choose in-app notifications, push notifications, or both"
+              - "The notification shows how many charts you were beaten on; tap it to see the details"
+              - "**Off by default.** Turn it on under Settings → \"Notifications\""
+            media: {type: video, src: 261127-v147rival.mp4, poster: 261127-v147rival.jpg}
+      - heading: "Tier List"
+        items:
+          - title: "Share the image without your progress"
+            desc: "You can now make an image of the Tier List without your own records on it!\nSet \"Include my records\" to \"Off\" on the share screen to share a clean Tier List with no progress marks."
+            media: {type: video, src: 261127-v147tiershare-tier.mp4, poster: 261127-v147tiershare-tier.jpg}
+      - heading: "Minor improvements and fixes"
+        items:
+          - title: "Improvements"
+            list:
+              - "The Tier List's \"Not achieved only\" filter and the game you have open now carry over to the share image"
+              - "[IIDX] You can now open the official site's rival registration from the Friends screen"
+          - title: "Bug fixes"
+            list:
+              - "[SDVX] Fixed Premium Course CSV sync fetching every song each time and taking tens of minutes"
+              - "[DDR, SDVX] Fixed \"Today's results\" showing changes in levels you didn't select after syncing all levels"
+              - "Fixed sync stopping working after changing your e-amusement pass"
+              - "If you log in again during a sync, the app now checks it's the same KONAMI ID before fetching records"
+              - "[GITADORA] Sync now remembers where to resume separately for each account"
+  ko:
+    title: "INFINITAS 기록 가져오기·라이벌 알림 등 대응"
+    sections:
+      - heading: "beatmania IIDX"
+        items:
+          - title: "INFINITAS 기록 가져오기"
+            games: [IIDX]
+            desc: "INFINITAS 기록을 가져올 수 있게 되었습니다!"
+            list:
+              - "동기화 화면에서 \"IIDX\" → \"INFINITAS\" → \"전곡(CSV)\"을 선택하면 가져옵니다 (INF 프리미엄 패스 유효 기간 중에만)"
+              - "홈의 NOTES RADAR는 AC와 INF를 전환해서 볼 수 있습니다"
+              - "곡 목록에서 AC·INF·둘 다 중 어떤 기록을 표시할지 고를 수 있습니다"
+              - "곡 상세에서 AC와 INF 양쪽 기록을 확인할 수 있습니다"
+              - "친구·과제곡·스코어 어택도 AC와 INF 기록에 대응했습니다"
+            media: {type: video, src: 261127-v147inf-iidx-infinitas-ac-inf.mp4, poster: 261127-v147inf-iidx-infinitas-ac-inf.jpg}
+      - heading: "친구·알림"
+        items:
+          - title: "라이벌에게 스코어를 추월당하면 알림"
+            desc: "라이벌로 등록한 친구에게 스코어를 추월당했을 때 알림을 받을 수 있게 되었습니다!"
+            list:
+              - "앱 내 알림과 푸시 알림 중 선택할 수 있으며, 둘 다도 가능합니다"
+              - "알림에는 추월당한 채보 수가 표시되며, 탭하면 내역을 확인할 수 있습니다"
+              - "**초기 설정은 꺼짐**입니다. 설정의 \"알림\"에서 켜 주세요"
+            media: {type: video, src: 261127-v147rival.mp4, poster: 261127-v147rival.jpg}
+      - heading: "Tier 표"
+        items:
+          - title: "내 달성 현황 없이 이미지 공유"
+            desc: "Tier 표를 내 기록이 표시되지 않은 상태로 이미지로 만들 수 있게 되었습니다!\n공유 화면의 \"내 기록 반영\"을 \"없음\"으로 하면, 달성 현황이 없는 Tier 표를 그대로 공유할 수 있습니다."
+            media: {type: video, src: 261127-v147tiershare-tier.mp4, poster: 261127-v147tiershare-tier.jpg}
+      - heading: "사소한 개선과 수정"
+        items:
+          - title: "기능 개선"
+            list:
+              - "Tier 표의 \"미달성만\" 필터와 열려 있는 기종 선택이 공유 이미지에도 반영되도록 했습니다"
+              - "[IIDX] 친구 화면에서 공식 사이트의 라이벌 등록을 열 수 있게 되었습니다"
+          - title: "버그 수정"
+            list:
+              - "[SDVX] 프리미엄 코스 CSV 동기화가 매번 전곡을 가져와 수십 분 걸리던 버그를 수정했습니다"
+              - "[DDR, SDVX] 모든 레벨을 동기화했을 때 선택하지 않은 레벨의 변화까지 \"오늘의 성과\"에 표시되던 버그를 수정했습니다"
+              - "e-amusement pass를 변경한 뒤 동기화할 수 없게 되던 버그를 수정했습니다"
+              - "동기화 중에 다시 로그인한 경우에도, 같은 KONAMI ID인지 확인한 뒤 기록을 가져오도록 했습니다"
+              - "[GITADORA] 동기화를 재개할 위치를 계정별로 관리하도록 수정했습니다"
+  zh:
+    title: "支援匯入INFINITAS紀錄、對手通知等"
+    sections:
+      - heading: "beatmania IIDX"
+        items:
+          - title: "匯入INFINITAS紀錄"
+            games: [IIDX]
+            desc: "現在可以匯入INFINITAS的紀錄了！"
+            list:
+              - "在同步畫面選擇「IIDX」→「INFINITAS」→「全曲（CSV）」即可匯入（僅限INF高級通行證有效期間）"
+              - "首頁的NOTES RADAR可切換AC與INF查看"
+              - "樂曲一覽可選擇顯示AC、INF或兩者的紀錄"
+              - "樂曲詳細可同時查看AC與INF的紀錄"
+              - "好友、課題曲、分數挑戰也支援AC與INF的紀錄了"
+            media: {type: video, src: 261127-v147inf-iidx-infinitas-ac-inf.mp4, poster: 261127-v147inf-iidx-infinitas-ac-inf.jpg}
+      - heading: "好友・通知"
+        items:
+          - title: "被對手超越分數時通知"
+            desc: "被登錄為對手的好友超越分數時，現在可以收到通知了！"
+            list:
+              - "可選擇App內通知、推播通知，或兩者皆開"
+              - "通知會顯示被超越的譜面數，點選即可查看明細"
+              - "**預設為關閉**。請在設定的「通知」中開啟"
+            media: {type: video, src: 261127-v147rival.mp4, poster: 261127-v147rival.jpg}
+      - heading: "Tier表"
+        items:
+          - title: "分享不含自己達成狀況的圖片"
+            desc: "現在可以將Tier表製作成不顯示自己紀錄的圖片了！\n在分享畫面將「反映我的紀錄」設為「無」，即可直接分享沒有達成狀況的Tier表。"
+            media: {type: video, src: 261127-v147tiershare-tier.mp4, poster: 261127-v147tiershare-tier.jpg}
+      - heading: "細微改善與修正"
+        items:
+          - title: "功能改善"
+            list:
+              - "Tier表的「僅未達成」篩選與目前開啟的機種，現在也會反映到分享圖片上"
+              - "[IIDX] 現在可以從好友畫面開啟官方網站的對手登錄"
+          - title: "錯誤修正"
+            list:
+              - "[SDVX] 修正高級課程的CSV同步每次都取得全曲、需要數十分鐘的問題"
+              - "[DDR, SDVX] 修正同步全部等級時，未選擇的等級變化也會顯示在「今天的成果」中的問題"
+              - "修正變更e-amusement pass後無法同步的問題"
+              - "同步中重新登入時，現在會先確認是同一個KONAMI ID再取得紀錄"
+              - "[GITADORA] 修正為依帳號分別管理同步的續傳位置"
 - id: "v1-4-6"
   kind: release
   version: "1.4.6"

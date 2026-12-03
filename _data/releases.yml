@@ -3,7 +3,7 @@
 - id: "v1-4-8"
   kind: release
   version: "1.4.8"
-  date: "2026-12-04"
+  date: "2026-12-03"
   ja:
     title: "INFINITASのCSV取り込み、軽微な改善・不具合対応"
     sections:
@@ -16,7 +16,7 @@
               - "同期設定でINFINITASの「全曲（CSV手動）」を選び、「ファイルを選ぶ」からCSVを読み込めます"
               - "SP・DPのファイルはまとめて選択できます。自動判別できない場合のみ、SP・DPを選びます"
               - "初回設定からも利用できるため、IIDXだけならKONAMIにログインせずに始められます"
-            media: {type: video, src: 261204-v148csv-iidx-infinitas-csv.mp4, poster: 261204-v148csv-iidx-infinitas-csv.jpg}
+            media: {type: video, src: 261203-v148csv-iidx-infinitas-csv.mp4, poster: 261203-v148csv-iidx-infinitas-csv.jpg}
       - heading: "DanceDanceRevolution"
         items:
           - title: "MISS数の記録・Tier表への対応"
@@ -26,11 +26,11 @@
               - "楽曲詳細のメモ欄にある「MISS」から、最後にプレーした時のMISS数を記録できます"
               - "カスタムTier表で「MISSの数」を選ぶと、0・1〜2・3〜5・6〜10・11〜20・21〜50・51以上の7段階に分けて表示します"
               - "FC以上の譜面は、MISS数を入力しなくても「0」に分類されます"
-            media: {type: video, src: 261204-v148miss-ddr-miss-tier.mp4, poster: 261204-v148miss-ddr-miss-tier.jpg}
+            media: {type: video, src: 261203-v148miss-ddr-miss-tier.mp4, poster: 261203-v148miss-ddr-miss-tier.jpg}
           - title: "ノーツ数での並べ替え"
             games: [DDR]
             desc: "楽曲一覧をノーツ数の多い順・少ない順に並べ替えられるようにしました。"
-            media: {type: video, src: 261204-v148notes-ddr.mp4, poster: 261204-v148notes-ddr.jpg}
+            media: {type: video, src: 261203-v148notes-ddr.mp4, poster: 261203-v148notes-ddr.jpg}
       - heading: "同期"
         items:
           - title: "別のカードの記録が混ざる不具合を修正"
@@ -78,7 +78,7 @@
               - "In sync settings, choose \"All (CSV file)\" for INFINITAS, then load your CSVs from \"Choose files\""
               - "You can select the SP and DP files together. You only pick SP or DP when it can't be detected automatically"
               - "It's also available during first-time setup, so if you only play IIDX you can start without logging in to KONAMI"
-            media: {type: video, src: 261204-v148csv-iidx-infinitas-csv.mp4, poster: 261204-v148csv-iidx-infinitas-csv.jpg}
+            media: {type: video, src: 261203-v148csv-iidx-infinitas-csv.mp4, poster: 261203-v148csv-iidx-infinitas-csv.jpg}
       - heading: "DanceDanceRevolution"
         items:
           - title: "MISS counts in the Tier List"
@@ -88,11 +88,11 @@
               - "Record the MISS count from your last play via \"MISS\" in the memo area of song details"
               - "Choose \"MISS count\" in a custom Tier List to sort charts into 7 tiers: 0, 1–2, 3–5, 6–10, 11–20, 21–50, and 51+"
               - "Charts cleared with FC or better count as \"0\" without entering a MISS count"
-            media: {type: video, src: 261204-v148miss-ddr-miss-tier.mp4, poster: 261204-v148miss-ddr-miss-tier.jpg}
+            media: {type: video, src: 261203-v148miss-ddr-miss-tier.mp4, poster: 261203-v148miss-ddr-miss-tier.jpg}
           - title: "Sort by note count"
             games: [DDR]
             desc: "You can now sort the song list by note count, most or fewest first."
-            media: {type: video, src: 261204-v148notes-ddr.mp4, poster: 261204-v148notes-ddr.jpg}
+            media: {type: video, src: 261203-v148notes-ddr.mp4, poster: 261203-v148notes-ddr.jpg}
       - heading: "Sync"
         items:
           - title: "Fixed records from another card getting mixed in"
@@ -140,7 +140,7 @@
               - "동기화 설정에서 INFINITAS의 \"전곡(CSV 수동)\"을 선택하고 \"파일 선택\"에서 CSV를 불러올 수 있습니다"
               - "SP·DP 파일을 한꺼번에 선택할 수 있습니다. 자동으로 판별할 수 없을 때만 SP·DP를 고릅니다"
               - "첫 설정에서도 사용할 수 있어 IIDX만 한다면 KONAMI에 로그인하지 않고 시작할 수 있습니다"
-            media: {type: video, src: 261204-v148csv-iidx-infinitas-csv.mp4, poster: 261204-v148csv-iidx-infinitas-csv.jpg}
+            media: {type: video, src: 261203-v148csv-iidx-infinitas-csv.mp4, poster: 261203-v148csv-iidx-infinitas-csv.jpg}
       - heading: "DanceDanceRevolution"
         items:
           - title: "MISS 수 기록 및 티어표 지원"
@@ -150,11 +150,11 @@
               - "곡 상세의 메모란에 있는 \"MISS\"에서 마지막 플레이의 MISS 수를 기록할 수 있습니다"
               - "커스텀 티어표에서 \"MISS 수\"를 선택하면 0·1~2·3~5·6~10·11~20·21~50·51 이상의 7단계로 나누어 표시합니다"
               - "FC 이상인 보면은 MISS 수를 입력하지 않아도 \"0\"으로 분류됩니다"
-            media: {type: video, src: 261204-v148miss-ddr-miss-tier.mp4, poster: 261204-v148miss-ddr-miss-tier.jpg}
+            media: {type: video, src: 261203-v148miss-ddr-miss-tier.mp4, poster: 261203-v148miss-ddr-miss-tier.jpg}
           - title: "노트 수로 정렬"
             games: [DDR]
             desc: "곡 목록을 노트 수가 많은 순·적은 순으로 정렬할 수 있게 되었습니다."
-            media: {type: video, src: 261204-v148notes-ddr.mp4, poster: 261204-v148notes-ddr.jpg}
+            media: {type: video, src: 261203-v148notes-ddr.mp4, poster: 261203-v148notes-ddr.jpg}
       - heading: "동기화"
         items:
           - title: "다른 카드의 기록이 섞이는 문제 수정"
@@ -202,7 +202,7 @@
               - "在同步設定中將 INFINITAS 選為「全曲(CSV手動)」，再從「選擇檔案」讀取 CSV"
               - "SP、DP 的檔案可以一次選取。只有無法自動判別時，才需要選擇 SP 或 DP"
               - "首次設定時也能使用，只玩 IIDX 的話不必登入 KONAMI 就能開始"
-            media: {type: video, src: 261204-v148csv-iidx-infinitas-csv.mp4, poster: 261204-v148csv-iidx-infinitas-csv.jpg}
+            media: {type: video, src: 261203-v148csv-iidx-infinitas-csv.mp4, poster: 261203-v148csv-iidx-infinitas-csv.jpg}
       - heading: "DanceDanceRevolution"
         items:
           - title: "記錄 MISS 數並對應 Tier 表"
@@ -212,11 +212,11 @@
               - "在樂曲詳情的備註欄中點「MISS」，即可記錄最後一次遊玩的 MISS 數"
               - "在自訂 Tier 表選擇「MISS 數」，會分成 0、1〜2、3〜5、6〜10、11〜20、21〜50、51 以上共 7 個等級顯示"
               - "FC 以上的譜面即使不輸入 MISS 數，也會歸類為「0」"
-            media: {type: video, src: 261204-v148miss-ddr-miss-tier.mp4, poster: 261204-v148miss-ddr-miss-tier.jpg}
+            media: {type: video, src: 261203-v148miss-ddr-miss-tier.mp4, poster: 261203-v148miss-ddr-miss-tier.jpg}
           - title: "依音符數排序"
             games: [DDR]
             desc: "樂曲列表現在可以依音符數由多到少、由少到多排序。"
-            media: {type: video, src: 261204-v148notes-ddr.mp4, poster: 261204-v148notes-ddr.jpg}
+            media: {type: video, src: 261203-v148notes-ddr.mp4, poster: 261203-v148notes-ddr.jpg}
       - heading: "同步"
         items:
           - title: "修正混入其他卡片紀錄的問題"

@@ -1,5 +1,257 @@
 # リリースノートの正本。X の告知（8/21 アップデート予告①〜⑦・公開時の投稿）の事実を、機能ごとに整理し直して書く。
 # 1項目 = 右の枠に出す画面1つ。画像・動画は site.release_media_base/<id>/ に置く。
+- id: "v1-4-8"
+  kind: release
+  version: "1.4.8"
+  date: "2026-12-04"
+  ja:
+    title: "INFINITASのCSV取り込み、軽微な改善・不具合対応"
+    sections:
+      - heading: "beatmania IIDX INFINITAS"
+        items:
+          - title: "CSVファイルから記録を取り込み"
+            games: [IIDX]
+            desc: "INFINITASの公式サイトからダウンロードしたCSVを、KONAMIへのログインなしで取り込めるようにしました！韓国サーバーのCSVにも対応しています。"
+            list:
+              - "同期設定でINFINITASの「全曲（CSV手動）」を選び、「ファイルを選ぶ」からCSVを読み込めます"
+              - "SP・DPのファイルはまとめて選択できます。自動判別できない場合のみ、SP・DPを選びます"
+              - "初回設定からも利用できるため、IIDXだけならKONAMIにログインせずに始められます"
+            media: {type: video, src: 261204-v148csv-iidx-infinitas-csv.mp4, poster: 261204-v148csv-iidx-infinitas-csv.jpg}
+      - heading: "DanceDanceRevolution"
+        items:
+          - title: "MISS数の記録・Tier表への対応"
+            games: [DDR]
+            desc: "譜面ごとにMISS数を記録し、Tier表で確認できるようにしました"
+            list:
+              - "楽曲詳細のメモ欄にある「MISS」から、最後にプレーした時のMISS数を記録できます"
+              - "カスタムTier表で「MISSの数」を選ぶと、0・1〜2・3〜5・6〜10・11〜20・21〜50・51以上の7段階に分けて表示します"
+              - "FC以上の譜面は、MISS数を入力しなくても「0」に分類されます"
+            media: {type: video, src: 261204-v148miss-ddr-miss-tier.mp4, poster: 261204-v148miss-ddr-miss-tier.jpg}
+          - title: "ノーツ数での並べ替え"
+            games: [DDR]
+            desc: "楽曲一覧をノーツ数の多い順・少ない順に並べ替えられるようにしました。"
+            media: {type: video, src: 261204-v148notes-ddr.mp4, poster: 261204-v148notes-ddr.jpg}
+      - heading: "同期"
+        items:
+          - title: "別のカードの記録が混ざる不具合を修正"
+            desc: "同じKONAMI IDで複数のカードを使っている場合、別のカードの記録が混ざることがある不具合を修正しました。"
+            list:
+              - "同期時にカードを確認し、前回と異なる場合は記録を取り込まず確認を表示します"
+              - "**すでに混ざった記録は、全曲同期で公式サイトの記録に合わせて修正できます**"
+              - "手入力した記録や、ゲームから削除された曲の記録は削除しません"
+      - heading: "SDVXのポラリスコード移植曲について"
+        items:
+          - title: "「今日の成果」に表示されなかった件"
+            games: [SDVX]
+            desc: "11/12に追加されたポラリスコード移植曲が「今日の成果」に表示されなかった件について、ご報告します。"
+            list:
+              - "1.4.5までは、アプリに未登録の新曲の記録を同期時に読み飛ばしていました"
+              - "1.4.6で記録を取り戻しましたが、プレー日が分からないため「今日の成果」には表示していません"
+              - "1.4.6以降は、未登録の新曲の記録も保存し、曲データが追加された時点で取り込むように修正しています"
+      - heading: "軽微な改善と修正"
+        items:
+          - title: "機能改善"
+            list:
+              - "楽曲詳細の曲名の読みを967曲分修正しました"
+              - "[IIDX] 公式サイトで「プレーデータが必要」と表示された場合、ホームに状況を表示するようにしました"
+              - "[POPN] 今作でイージーゲージを使用している譜面のクリア判定を修正しました"
+              - "通信が遅い場合も、統計を最後まで取得できるようにしました"
+          - title: "不具合修正"
+            list:
+              - "[SDVX] IMPERIAL Ⅰ・Ⅱで偏差値が表示されない不具合を修正しました"
+              - "[GITADORA] 6曲のジャケット画像の誤りを修正しました"
+              - "[DDR] 譜面表示が画面下部に隠れる不具合を修正しました"
+              - "[IIDX] ランダムレーンチケットを31枚以上持っている場合に読み込めない不具合を修正しました"
+              - "[POPN] 未プレー曲や隠し曲の読み取りで同期が失敗する不具合を修正しました"
+              - "[POPN] 一度に読み取れる曲数の上限に達した場合、残りを次回の同期で取得するようにしました"
+              - "[iPhone] 画像の共有・保存時にアプリが終了することがある不具合を修正しました"
+              - "起動に時間がかかった場合も、端末の記録を読み込めた時点で先に進むように修正しました"
+  en:
+    title: "INFINITAS CSV import, plus minor improvements and fixes"
+    sections:
+      - heading: "beatmania IIDX INFINITAS"
+        items:
+          - title: "Import records from CSV files"
+            games: [IIDX]
+            desc: "You can now import CSV files downloaded from the official INFINITAS site, without logging in to KONAMI! CSVs from the Korean server are supported too."
+            list:
+              - "In sync settings, choose \"All (CSV file)\" for INFINITAS, then load your CSVs from \"Choose files\""
+              - "You can select the SP and DP files together. You only pick SP or DP when it can't be detected automatically"
+              - "It's also available during first-time setup, so if you only play IIDX you can start without logging in to KONAMI"
+            media: {type: video, src: 261204-v148csv-iidx-infinitas-csv.mp4, poster: 261204-v148csv-iidx-infinitas-csv.jpg}
+      - heading: "DanceDanceRevolution"
+        items:
+          - title: "MISS counts in the Tier List"
+            games: [DDR]
+            desc: "You can now record the MISS count for each chart and check it in the Tier List"
+            list:
+              - "Record the MISS count from your last play via \"MISS\" in the memo area of song details"
+              - "Choose \"MISS count\" in a custom Tier List to sort charts into 7 tiers: 0, 1–2, 3–5, 6–10, 11–20, 21–50, and 51+"
+              - "Charts cleared with FC or better count as \"0\" without entering a MISS count"
+            media: {type: video, src: 261204-v148miss-ddr-miss-tier.mp4, poster: 261204-v148miss-ddr-miss-tier.jpg}
+          - title: "Sort by note count"
+            games: [DDR]
+            desc: "You can now sort the song list by note count, most or fewest first."
+            media: {type: video, src: 261204-v148notes-ddr.mp4, poster: 261204-v148notes-ddr.jpg}
+      - heading: "Sync"
+        items:
+          - title: "Fixed records from another card getting mixed in"
+            desc: "Fixed an issue where records from another card could get mixed in if you use multiple cards with the same KONAMI ID."
+            list:
+              - "Sync now checks the card, and if it differs from last time, it shows a confirmation instead of importing records"
+              - "**Records that were already mixed in can be corrected to match the official site with an all-songs sync**"
+              - "Records you entered manually and records for songs removed from the game are not deleted"
+      - heading: "About SDVX's Polaris Chord port songs"
+        items:
+          - title: "Songs not showing in \"Today's results\""
+            games: [SDVX]
+            desc: "A report on the Polaris Chord port songs added on 11/12 not showing in \"Today's results\"."
+            list:
+              - "Up to 1.4.5, sync skipped records for new songs not yet registered in the app"
+              - "1.4.6 recovered those records, but since their play date is unknown, they are not shown in \"Today's results\""
+              - "From 1.4.6 on, records for unregistered new songs are saved and imported once the song data is added"
+      - heading: "Minor improvements and fixes"
+        items:
+          - title: "Improvements"
+            list:
+              - "Corrected the title readings of 967 songs in song details"
+              - "[IIDX] Home now shows the status when the official site says play data is required"
+              - "[POPN] Fixed the clear judgment for charts played with the Easy gauge in the current version"
+              - "Statistics now finish loading even on slow connections"
+          - title: "Bug fixes"
+            list:
+              - "[SDVX] Fixed deviation scores not showing in IMPERIAL I and II"
+              - "[GITADORA] Fixed incorrect jacket images for 6 songs"
+              - "[DDR] Fixed the chart view being hidden at the bottom of the screen"
+              - "[IIDX] Fixed Random Lane Tickets failing to load when you have 31 or more"
+              - "[POPN] Fixed sync failing when reading unplayed or hidden songs"
+              - "[POPN] When the per-sync song limit is reached, the rest is now fetched on the next sync"
+              - "[iPhone] Fixed the app sometimes closing when sharing or saving an image"
+              - "If startup takes a while, the app now moves on as soon as your on-device records are loaded"
+  ko:
+    title: "INFINITAS CSV 가져오기, 소소한 개선 및 버그 수정"
+    sections:
+      - heading: "beatmania IIDX INFINITAS"
+        items:
+          - title: "CSV 파일로 기록 가져오기"
+            games: [IIDX]
+            desc: "INFINITAS 공식 사이트에서 다운로드한 CSV를 KONAMI 로그인 없이 가져올 수 있게 되었습니다! 한국 서버의 CSV도 지원합니다."
+            list:
+              - "동기화 설정에서 INFINITAS의 \"전곡(CSV 수동)\"을 선택하고 \"파일 선택\"에서 CSV를 불러올 수 있습니다"
+              - "SP·DP 파일을 한꺼번에 선택할 수 있습니다. 자동으로 판별할 수 없을 때만 SP·DP를 고릅니다"
+              - "첫 설정에서도 사용할 수 있어 IIDX만 한다면 KONAMI에 로그인하지 않고 시작할 수 있습니다"
+            media: {type: video, src: 261204-v148csv-iidx-infinitas-csv.mp4, poster: 261204-v148csv-iidx-infinitas-csv.jpg}
+      - heading: "DanceDanceRevolution"
+        items:
+          - title: "MISS 수 기록 및 티어표 지원"
+            games: [DDR]
+            desc: "보면별로 MISS 수를 기록하고 티어표에서 확인할 수 있게 되었습니다"
+            list:
+              - "곡 상세의 메모란에 있는 \"MISS\"에서 마지막 플레이의 MISS 수를 기록할 수 있습니다"
+              - "커스텀 티어표에서 \"MISS 수\"를 선택하면 0·1~2·3~5·6~10·11~20·21~50·51 이상의 7단계로 나누어 표시합니다"
+              - "FC 이상인 보면은 MISS 수를 입력하지 않아도 \"0\"으로 분류됩니다"
+            media: {type: video, src: 261204-v148miss-ddr-miss-tier.mp4, poster: 261204-v148miss-ddr-miss-tier.jpg}
+          - title: "노트 수로 정렬"
+            games: [DDR]
+            desc: "곡 목록을 노트 수가 많은 순·적은 순으로 정렬할 수 있게 되었습니다."
+            media: {type: video, src: 261204-v148notes-ddr.mp4, poster: 261204-v148notes-ddr.jpg}
+      - heading: "동기화"
+        items:
+          - title: "다른 카드의 기록이 섞이는 문제 수정"
+            desc: "같은 KONAMI ID로 여러 카드를 사용하는 경우 다른 카드의 기록이 섞일 수 있는 문제를 수정했습니다."
+            list:
+              - "동기화할 때 카드를 확인하고, 이전과 다르면 기록을 가져오지 않고 확인을 표시합니다"
+              - "**이미 섞인 기록은 전곡 동기화로 공식 사이트의 기록에 맞춰 바로잡을 수 있습니다**"
+              - "직접 입력한 기록과 게임에서 삭제된 곡의 기록은 삭제하지 않습니다"
+      - heading: "SDVX 폴라리스 코드 이식곡에 대해"
+        items:
+          - title: "\"오늘의 성과\"에 표시되지 않았던 건"
+            games: [SDVX]
+            desc: "11/12에 추가된 폴라리스 코드 이식곡이 \"오늘의 성과\"에 표시되지 않았던 건에 대해 알려드립니다."
+            list:
+              - "1.4.5까지는 앱에 등록되지 않은 신곡의 기록을 동기화 때 건너뛰었습니다"
+              - "1.4.6에서 기록을 되찾았지만, 플레이 날짜를 알 수 없어 \"오늘의 성과\"에는 표시하지 않습니다"
+              - "1.4.6부터는 미등록 신곡의 기록도 저장하고, 곡 데이터가 추가되는 시점에 가져오도록 수정했습니다"
+      - heading: "소소한 개선 및 수정"
+        items:
+          - title: "기능 개선"
+            list:
+              - "곡 상세의 곡명 읽기를 967곡분 수정했습니다"
+              - "[IIDX] 공식 사이트에 \"플레이 데이터가 필요\"하다고 표시되는 경우 홈에 상황을 표시하도록 했습니다"
+              - "[POPN] 이번 작품에서 이지 게이지를 사용한 보면의 클리어 판정을 수정했습니다"
+              - "통신이 느린 경우에도 통계를 끝까지 받아올 수 있게 했습니다"
+          - title: "버그 수정"
+            list:
+              - "[SDVX] IMPERIAL Ⅰ·Ⅱ에서 편차치가 표시되지 않는 문제를 수정했습니다"
+              - "[GITADORA] 6곡의 재킷 이미지 오류를 수정했습니다"
+              - "[DDR] 보면 표시가 화면 아래에 가려지는 문제를 수정했습니다"
+              - "[IIDX] 랜덤 레인 티켓을 31장 이상 가진 경우 불러오지 못하는 문제를 수정했습니다"
+              - "[POPN] 미플레이곡이나 숨겨진 곡을 읽을 때 동기화가 실패하는 문제를 수정했습니다"
+              - "[POPN] 한 번에 읽을 수 있는 곡 수의 상한에 도달하면 나머지는 다음 동기화에서 가져오도록 했습니다"
+              - "[iPhone] 이미지를 공유·저장할 때 앱이 종료되는 경우가 있는 문제를 수정했습니다"
+              - "시작에 시간이 걸려도 기기의 기록을 불러온 시점에 다음으로 넘어가도록 수정했습니다"
+  zh:
+    title: "支援匯入 INFINITAS CSV，以及細部改善與錯誤修正"
+    sections:
+      - heading: "beatmania IIDX INFINITAS"
+        items:
+          - title: "從 CSV 檔案匯入紀錄"
+            games: [IIDX]
+            desc: "現在可以不登入 KONAMI，直接匯入從 INFINITAS 官方網站下載的 CSV！也支援韓國伺服器的 CSV。"
+            list:
+              - "在同步設定中將 INFINITAS 選為「全曲(CSV手動)」，再從「選擇檔案」讀取 CSV"
+              - "SP、DP 的檔案可以一次選取。只有無法自動判別時，才需要選擇 SP 或 DP"
+              - "首次設定時也能使用，只玩 IIDX 的話不必登入 KONAMI 就能開始"
+            media: {type: video, src: 261204-v148csv-iidx-infinitas-csv.mp4, poster: 261204-v148csv-iidx-infinitas-csv.jpg}
+      - heading: "DanceDanceRevolution"
+        items:
+          - title: "記錄 MISS 數並對應 Tier 表"
+            games: [DDR]
+            desc: "現在可以為每個譜面記錄 MISS 數，並在 Tier 表中查看"
+            list:
+              - "在樂曲詳情的備註欄中點「MISS」，即可記錄最後一次遊玩的 MISS 數"
+              - "在自訂 Tier 表選擇「MISS 數」，會分成 0、1〜2、3〜5、6〜10、11〜20、21〜50、51 以上共 7 個等級顯示"
+              - "FC 以上的譜面即使不輸入 MISS 數，也會歸類為「0」"
+            media: {type: video, src: 261204-v148miss-ddr-miss-tier.mp4, poster: 261204-v148miss-ddr-miss-tier.jpg}
+          - title: "依音符數排序"
+            games: [DDR]
+            desc: "樂曲列表現在可以依音符數由多到少、由少到多排序。"
+            media: {type: video, src: 261204-v148notes-ddr.mp4, poster: 261204-v148notes-ddr.jpg}
+      - heading: "同步"
+        items:
+          - title: "修正混入其他卡片紀錄的問題"
+            desc: "修正了以同一個 KONAMI ID 使用多張卡片時，可能混入其他卡片紀錄的問題。"
+            list:
+              - "同步時會確認卡片，若與上次不同，將不匯入紀錄並顯示確認畫面"
+              - "**已經混入的紀錄，可以透過全曲同步，依官方網站的紀錄修正**"
+              - "手動輸入的紀錄，以及已從遊戲中刪除的樂曲紀錄，不會被刪除"
+      - heading: "關於 SDVX 的 Polaris Chord 移植曲"
+        items:
+          - title: "未顯示在「今天的成果」的問題"
+            games: [SDVX]
+            desc: "關於 11/12 新增的 Polaris Chord 移植曲未顯示在「今天的成果」的問題，向您說明。"
+            list:
+              - "1.4.5 以前，同步時會略過 App 尚未登錄之新曲的紀錄"
+              - "1.4.6 已找回這些紀錄，但由於無法得知遊玩日期，因此不會顯示在「今天的成果」"
+              - "1.4.6 起，未登錄新曲的紀錄也會保存，並在樂曲資料加入時匯入"
+      - heading: "細部改善與修正"
+        items:
+          - title: "功能改善"
+            list:
+              - "修正了樂曲詳情中 967 首樂曲的曲名讀音"
+              - "[IIDX] 官方網站顯示「需要遊玩資料」時，首頁會顯示目前狀況"
+              - "[POPN] 修正了本作中使用 Easy 量表之譜面的通關判定"
+              - "即使連線緩慢，也能完整取得統計資料"
+          - title: "錯誤修正"
+            list:
+              - "[SDVX] 修正 IMPERIAL Ⅰ・Ⅱ 未顯示偏差值的問題"
+              - "[GITADORA] 修正 6 首樂曲的封面圖片錯誤"
+              - "[DDR] 修正譜面顯示被畫面下方遮住的問題"
+              - "[IIDX] 修正持有 31 張以上隨機軌道券時無法讀取的問題"
+              - "[POPN] 修正讀取未遊玩曲或隱藏曲時同步失敗的問題"
+              - "[POPN] 達到一次可讀取的樂曲數上限時，剩餘部分會在下次同步時取得"
+              - "[iPhone] 修正分享・儲存圖片時 App 有時會關閉的問題"
+              - "即使啟動較慢，也會在讀取到裝置上的紀錄後繼續進行"
 - id: "v1-4-7"
   kind: release
   version: "1.4.7"

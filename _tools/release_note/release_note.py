@@ -332,8 +332,38 @@ def write_pages(entry: dict) -> list[Path]:
 
 # ---------- コマンド ----------
 
+CARRY = Path(__file__).with_name("carryover.yml")
+
+
+def check_carryover(md: Path, rid: str, date: str = "9999") -> list[dict]:
+    """載せる約束（carryover.yml）のうち、この記事に入っていない物を返す。約束の正本は川口さんの逐語（quote）。
+    約束の日（since）より前の記事は見ない（出した記事を直して組み直す時に止めないため）。"""
+    if not CARRY.exists():
+        return []
+    text = md.read_text(encoding="utf-8")
+    items = yaml.safe_load(CARRY.read_text(encoding="utf-8")) or []
+    return [it for it in items if it.get("done_in") in (None, rid) and str(date) >= str(it.get("since", ""))
+            and not all(w in text for w in it["words"])]
+
+
+def mark_carryover(md: Path, rid: str) -> None:
+    if not CARRY.exists():
+        return
+    text = CARRY.read_text(encoding="utf-8")
+    items = yaml.safe_load(text) or []
+    for it in items:
+        if it.get("done_in") is None and all(w in md.read_text(encoding="utf-8") for w in it["words"]):
+            text = re.sub(r"(- key: " + re.escape(it["key"]) + r"\n(?:  .*\n)*?  done_in: )null", r"\g<1>" + rid, text)
+    CARRY.write_text(text, encoding="utf-8")
+
+
 def cmd_build(md: Path) -> int:
     entry = parse_md(md)
+    missing = check_carryover(md, entry["id"], str(entry.get("date", "9999")))
+    if missing:
+        for it in missing:
+            print(f"載せる約束が原稿にありません（{it['key']}）: {it['what']}。原稿に {'・'.join(it['words'])} を含めてください。約束: {it['quote']}")
+        return 3
     tr, todo = merge_translations(entry)
     trp = write_tr(entry["id"], tr)
     if todo:
@@ -349,6 +379,7 @@ def cmd_build(md: Path) -> int:
     (SRC_DIR / entry["id"]).mkdir(parents=True, exist_ok=True)
     if md.resolve() != (SRC_DIR / entry["id"] / "ja.md").resolve():
         shutil.copyfile(md, SRC_DIR / entry["id"] / "ja.md")
+    mark_carryover(md, entry["id"])
     print(f"記事データ: {DATA.relative_to(SITE)}（id {entry['id']}）")
     print("ページ: " + " ".join(str(p.relative_to(SITE)) for p in pages))
     print(f"原稿の写し: {(SRC_DIR / entry['id'] / 'ja.md').relative_to(SITE)}")

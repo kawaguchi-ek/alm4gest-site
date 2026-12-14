@@ -1,0 +1,263 @@
+# 英・韓・中の訳。Claude が書く（川口さんは直さない）。
+# src は訳したときの日本語。原稿の日本語が変わった文は build が TODO に戻す。
+# アプリの用語は konami_score_app/lib/l10n/app_*.arb に合わせる。
+src:
+  title: プロフィールのフレーム・ビンゴを追加しました
+  sections:
+  - heading: プロフィールのフレーム・AP
+    items:
+    - title: APを貯めてアイコンをカスタマイズ
+      desc: 'アプリの起動・同期・自己ベストの更新などのミッションでAPが貯まり、プロフィールのアイコンに付けるフレームが成長するようになりました！
+
+        フレームは、フレンド一覧やスコアタのランキングなどにも反映されます。'
+      list:
+      - プロフィールの「フレーム(AP)」から、ミッションの達成状況や次のフレームまでのAPを確認できます
+      - フレームの柄や色を変更できます（好きな色を自由に設定することもできます）
+  - heading: ビンゴ
+    items:
+    - title: 自分に合ったビンゴを探して遊ぶ
+      desc: '練習したい地力要素や目標に合わせて、ビンゴで遊べるようにしました！
+
+        各機種の攻略サイトを参考に、練習テーマごとのサンプルも用意しています。'
+      list:
+      - ホームの「課題曲｜ビンゴ」の「ビンゴを作る・探す・フレンドに送る」から、自分のLvに合ったビンゴを探せます
+      - 1枚のカードで遊ぶビンゴと、複数のカードを順に進めるロードマップがあります
+      - 同期すると目標を達成したマスが埋まり、列がそろうとAPがもらえます
+    - title: ビンゴを作って共有する
+      desc: 自分でビンゴやロードマップを作り、フレンドに送ったり、SNSなどで共有したりできます。
+      list:
+      - カードのサイズは3×3・4×4・5×5から選べます
+      - マスごとにクリア・ランク・スコアなどの目標を設定できます
+      - 画像・リンクで共有することが出来ます
+  - heading: 成長の目標
+    items:
+    - title: 毎週・毎月繰り返す目標
+      desc: 「毎週新たに10曲クリアする」といった、繰り返しの目標を設定できるようにしました。
+      list:
+      - 毎週・毎月の繰り返しを設定できます
+      - 「新規だけ」を選ぶと、期間内に新しくクリア・フルコンボなどを達成した曲だけをカウントします
+  - heading: スコアタ
+    items:
+    - title: 最大200曲のスコアタに対応
+      desc: スコアタの課題曲の上限を20曲から200曲に引き上げました。
+  - heading: 楽曲一覧
+    items:
+    - title: 曲ごとの最高難易度で絞り込み
+      desc: 難易度の絞り込みで、各曲の一番上の難易度の譜面だけを表示できるようにしました。
+    - title: クリアランプの分類
+      desc: CLEAR・LIFE4・ASSISTを区別して絞り込めるようにしました。成長タブのクリアランプ分布にも反映しています。
+  - heading: （ご要望への回答）KONAMI IDのログインについて
+    items:
+    - title: パスキーへの対応は出来ないことが分かりました
+      desc: 'KONAMI側でアプリとの紐づけが行われていないため、ALM4GEST内でのログインにはパスキーを使用できません。
+
+        アプリをよく起動する方は、設定の「起動時にログインをチェックする」をオンにすると、再ログインの頻度を減らせます。'
+  - heading: 軽微な改善と修正
+    items:
+    - title: 機能改善
+      list:
+      - 全曲同期に切り替わった場合、その理由と同期を速くする方法を表示するようにしました
+      - 曲データの配信元に接続できない場合も、アプリ内の曲データで同期を始められるようにしました
+      - 楽曲詳細の比較タブに、現在の成績より一つ上の段階を達成している人の割合を表示するようにしました
+      - 曲名の読みを見直しました（以前の読みでも検索できます）
+      - プロフィールの表示を高速化しました
+      - '[SDVX] MAXXIVE COMPLETEの略称をMXCに変更しました'
+    - title: 不具合修正
+      list:
+      - KONAMIのサイトにつながりにくい場合に、同期からログイン画面を開けない不具合を修正しました
+      - '[GITADORA] 42曲のジャケット画像の誤りを修正しました'
+en:
+  title: Profile frames and Bingo
+  sections:
+  - heading: Profile frame & AP
+    items:
+    - title: Earn AP to customize your icon
+      desc: 'Missions such as launching the app, syncing, and setting new personal bests now earn AP, which grows the frame around your profile icon!
+
+        Your frame also appears in places like the friend list and Score Attack rankings.'
+      list:
+      - Check your mission progress and the AP needed for the next frame from "Frame (AP)" on your profile
+      - Change the pattern and color of your frame (you can also set any color you like)
+  - heading: Bingo
+    items:
+    - title: Find a bingo that suits you and play
+      desc: 'You can now play bingo built around the skills and goals you want to practice!
+
+        We''ve also prepared samples for each practice theme, based on strategy sites for each game.'
+      list:
+      - Find a bingo that fits your level from "Make, find, or send a bingo" under "Challenge songs | Bingo" on Home
+      - Play a bingo on a single card, or a roadmap that takes you through several cards in order
+      - Syncing fills in the squares whose goals you've met, and completing a line earns AP
+    - title: Make and share your own bingo
+      desc: Make your own bingos and roadmaps, then send them to friends or share them on social media.
+      list:
+      - Choose a card size of 3×3, 4×4, or 5×5
+      - Set a goal for each square, such as a clear, grade, or score
+      - Share as an image or a link
+  - heading: Growth goals
+    items:
+    - title: Weekly and monthly repeating goals
+      desc: You can now set repeating goals, such as "clear 10 new songs every week."
+      list:
+      - Set a goal to repeat weekly or monthly
+      - Choose "New only" to count only songs you newly cleared, full-combo'd, and so on during the period
+  - heading: Score Attack
+    items:
+    - title: Score Attacks with up to 200 songs
+      desc: Raised the song limit for Score Attacks from 20 to 200.
+  - heading: Song list
+    items:
+    - title: Filter by each song's highest difficulty
+      desc: The difficulty filter can now show only each song's top-difficulty chart.
+    - title: Clear lamp categories
+      desc: You can now filter CLEAR, LIFE4, and ASSIST separately. This also applies to the clear lamp distribution on the Growth tab.
+  - heading: '(Re: your requests) About KONAMI ID login'
+    items:
+    - title: Passkeys can't be supported
+      desc: 'Because KONAMI hasn''t linked passkeys with the app, you can''t use a passkey to log in within ALM4GEST.
+
+        If you open the app often, turning on "Check login at launch" in Settings means you''ll need to log in again less often.'
+  - heading: Minor improvements and fixes
+    items:
+    - title: Improvements
+      list:
+      - When a sync switches to a full sync, the app now shows why and how to make syncing faster
+      - When the song data server can't be reached, you can now start syncing with the song data built into the app
+      - The Compare tab in song details now shows the share of players who have reached the next level above your current result
+      - Revised song name readings (the old readings still work in search)
+      - Made the profile load faster
+      - '[SDVX] Changed the abbreviation for MAXXIVE COMPLETE to MXC'
+    - title: Bug fixes
+      list:
+      - Fixed being unable to open the login screen from sync when the KONAMI site is hard to reach
+      - '[GITADORA] Fixed incorrect jacket images for 42 songs'
+ko:
+  title: 프로필 프레임·빙고 추가
+  sections:
+  - heading: 프로필 프레임·AP
+    items:
+    - title: AP를 모아 아이콘 꾸미기
+      desc: '앱 실행·동기화·자기 베스트 갱신 등의 미션으로 AP가 쌓이고, 프로필 아이콘에 다는 프레임이 성장하게 되었습니다!
+
+        프레임은 친구 목록과 스코어 어택 랭킹 등에도 반영됩니다.'
+      list:
+      - 프로필의 '프레임(AP)'에서 미션 달성 상황과 다음 프레임까지 필요한 AP를 확인할 수 있습니다
+      - 프레임의 무늬와 색을 바꿀 수 있습니다(원하는 색을 자유롭게 설정할 수도 있습니다)
+  - heading: 빙고
+    items:
+    - title: 나에게 맞는 빙고를 찾아 플레이
+      desc: '연습하고 싶은 기본기 요소나 목표에 맞춰 빙고로 플레이할 수 있게 되었습니다!
+
+        각 기종의 공략 사이트를 참고해 연습 테마별 샘플도 준비했습니다.'
+      list:
+      - 홈의 '과제곡｜빙고'에 있는 '빙고 만들기·찾기·친구에게 보내기'에서 내 Lv에 맞는 빙고를 찾을 수 있습니다
+      - 카드 1장으로 플레이하는 빙고와, 여러 카드를 차례로 진행하는 로드맵이 있습니다
+      - 동기화하면 목표를 달성한 칸이 채워지고, 한 줄이 완성되면 AP를 받을 수 있습니다
+    - title: 빙고를 만들어 공유하기
+      desc: 직접 빙고나 로드맵을 만들어 친구에게 보내거나 SNS 등에 공유할 수 있습니다.
+      list:
+      - 카드 크기는 3×3·4×4·5×5 중에서 고를 수 있습니다
+      - 칸마다 클리어·랭크·스코어 등의 목표를 설정할 수 있습니다
+      - 이미지·링크로 공유할 수 있습니다
+  - heading: 성장 목표
+    items:
+    - title: 매주·매월 반복하는 목표
+      desc: '''매주 새로 10곡 클리어하기'' 같은 반복 목표를 설정할 수 있게 되었습니다.'
+      list:
+      - 매주·매월 반복을 설정할 수 있습니다
+      - '''신규만''을 선택하면 기간 안에 새로 클리어·풀콤보 등을 달성한 곡만 셉니다'
+  - heading: 스코어 어택
+    items:
+    - title: 최대 200곡 스코어 어택 지원
+      desc: 스코어 어택의 지정곡 상한을 20곡에서 200곡으로 늘렸습니다.
+  - heading: 곡 목록
+    items:
+    - title: 곡별 최고 난이도로 필터
+      desc: 난이도 필터에서 각 곡의 가장 높은 난이도 채보만 표시할 수 있게 되었습니다.
+    - title: 클리어 램프 분류
+      desc: CLEAR·LIFE4·ASSIST를 구분해 필터할 수 있게 되었습니다. 성장 탭의 클리어 램프 분포에도 반영됩니다.
+  - heading: (요청에 대한 답변) KONAMI ID 로그인에 대해
+    items:
+    - title: 패스키는 지원할 수 없는 것으로 확인되었습니다
+      desc: 'KONAMI 측에서 앱과의 연동이 이루어지지 않아, ALM4GEST 안에서 로그인할 때 패스키를 사용할 수 없습니다.
+
+        앱을 자주 실행하신다면 설정의 ''실행 시 로그인 확인''을 켜 두면 다시 로그인하는 횟수를 줄일 수 있습니다.'
+  - heading: 소소한 개선 및 수정
+    items:
+    - title: 기능 개선
+      list:
+      - 전곡 동기화로 전환된 경우 그 이유와 동기화를 빠르게 하는 방법을 표시하도록 했습니다
+      - 곡 데이터 배포 서버에 연결할 수 없을 때도 앱 안의 곡 데이터로 동기화를 시작할 수 있게 했습니다
+      - 악곡 상세의 비교 탭에 현재 성적보다 한 단계 위를 달성한 사람의 비율을 표시하도록 했습니다
+      - 곡명 읽기를 다시 정리했습니다(이전 읽기로도 검색할 수 있습니다)
+      - 프로필 표시 속도를 높였습니다
+      - '[SDVX] MAXXIVE COMPLETE의 약칭을 MXC로 변경했습니다'
+    - title: 버그 수정
+      list:
+      - KONAMI 사이트에 연결이 잘 안 될 때 동기화에서 로그인 화면을 열 수 없던 문제를 수정했습니다
+      - '[GITADORA] 42곡의 재킷 이미지 오류를 수정했습니다'
+zh:
+  title: 新增個人檔案頭像框與賓果
+  sections:
+  - heading: 個人檔案頭像框・AP
+    items:
+    - title: 累積AP，自訂你的頭像
+      desc: '啟動App、同步、刷新個人最佳等任務都能累積AP，讓個人檔案頭像的頭像框成長！
+
+        頭像框也會顯示在好友列表與分數挑戰排行榜等處。'
+      list:
+      - 可在個人檔案的「頭像框(AP)」查看任務達成狀況，以及距離下一個頭像框所需的AP
+      - 可以變更頭像框的花紋與顏色（也能自由設定喜歡的顏色）
+  - heading: 賓果
+    items:
+    - title: 找到適合自己的賓果來玩
+      desc: '現在可以配合想練習的實力要素與目標來玩賓果了！
+
+        我們也參考各機種的攻略網站，準備了各練習主題的範例。'
+      list:
+      - 從首頁「課題曲｜賓果」的「建立・尋找・傳送賓果給好友」，可以找到適合自己Lv的賓果
+      - 有用一張卡片遊玩的賓果，以及依序挑戰多張卡片的路線圖
+      - 同步後，達成目標的格子會被填滿，連成一線就能獲得AP
+    - title: 建立並分享賓果
+      desc: 可以自己建立賓果或路線圖，傳送給好友，或分享到社群網站等處。
+      list:
+      - 卡片大小可從3×3・4×4・5×5中選擇
+      - 每一格都能設定通關・評級・分數等目標
+      - 可以用圖片或連結分享
+  - heading: 成長目標
+    items:
+    - title: 每週・每月重複的目標
+      desc: 現在可以設定「每週新通關10首」之類的重複目標了。
+      list:
+      - 可以設定每週或每月重複
+      - 選擇「只算新的」後，只會計算期間內新達成通關、全連等的曲目
+  - heading: 分數挑戰
+    items:
+    - title: 支援最多200首的分數挑戰
+      desc: 分數挑戰的指定曲上限從20首提高到200首。
+  - heading: 樂曲一覽
+    items:
+    - title: 依每首歌的最高難度篩選
+      desc: 難度篩選現在可以只顯示每首歌最高難度的譜面。
+    - title: 通關燈分類
+      desc: 現在可以分別篩選CLEAR・LIFE4・ASSIST。成長分頁的通關燈分布也會反映。
+  - heading: （回覆您的需求）關於KONAMI ID的登入
+    items:
+    - title: 確認無法支援通行密鑰
+      desc: '由於KONAMI方面並未與App建立連結，在ALM4GEST內登入時無法使用通行密鑰。
+
+        經常啟動App的玩家，只要在設定中開啟「啟動時檢查登入」，就能減少重新登入的次數。'
+  - heading: 細部改善與修正
+    items:
+    - title: 功能改善
+      list:
+      - 切換為全曲同步時，會顯示原因以及加快同步的方法
+      - 無法連線到曲目資料的發佈來源時，也能使用App內建的曲目資料開始同步
+      - 樂曲詳情的比較分頁中，會顯示比目前成績高一個階段的玩家比例
+      - 重新檢視了曲名的讀音（舊讀音仍可搜尋）
+      - 加快了個人檔案的顯示速度
+      - '[SDVX] 將MAXXIVE COMPLETE的簡稱改為MXC'
+    - title: 錯誤修正
+      list:
+      - 修正KONAMI網站連線不穩時，無法從同步開啟登入畫面的問題
+      - '[GITADORA] 修正42首曲目的封面圖片錯誤'

@@ -1276,6 +1276,182 @@
           - title: "錯誤修正"
             games: [GITADORA]
             desc: "修正為將官方網站上達成率為「NO」的譜面視為沒有紀錄的譜面。下次同步後，只在 GW 遊玩過的譜面將不再計入 Δ 的 Skill。"
+- id: "v1-4-13"
+  kind: release
+  version: "1.4.13"
+  date: "2026-12-25"
+  ja:
+    title: "統計Tierの種類を拡充しました"
+    sections:
+      - heading: "Tier表"
+        items:
+          - title: "スコア別の統計Tier"
+            desc: "指定したスコア以上を出している人の割合で、Tier表を作れるようにしました！\nクリア難度だけでなく、スコアを伸ばす際の難易度の目安としても使えます。"
+            list:
+              - "統計Tierの左下にある「クリア難度」などのボタンから、目標とするスコア（GITADORAは達成率）を選べます"
+              - "自分が目標スコアに到達している譜面には、達成済のマークが付きます"
+            media: {type: video, src: 261225-v1413score-tier.mp4, poster: 261225-v1413score-tier.jpg}
+          - title: "GP先行曲の絞り込み"
+            games: [DDR]
+            desc: "Tier表からGP先行曲を除外できるようにしました。"
+            media: {type: image, src: 261225-v1413gp-gp.jpg}
+      - heading: "楽曲一覧"
+        items:
+          - title: "曲・譜面の追加日順で並べ替え"
+            desc: "楽曲一覧を、曲や譜面が追加された日付で並べ替えられるようにしました。"
+            list:
+              - "追加日順で表示している時は、各譜面の追加日も確認できます"
+              - "追加日が不明な曲は、そのバージョンの稼働日を基準に並べます（調べきれなかった部分なので、今後改善していきいと思っています）"
+            media: {type: video, src: 261225-v1413added.mp4, poster: 261225-v1413added.jpg}
+      - heading: "表示設定"
+        items:
+          - title: "全体の上位%・得意／苦手の表示切り替え"
+            desc: "設定の「表示」から、全体の上位%や得意・苦手の表示を隠せるようにしました。\n非表示にしていても、得意度での絞り込みや並べ替えは引き続き使えます。"
+            media: {type: video, src: 261225-v1413hide.mp4, poster: 261225-v1413hide.jpg}
+      - heading: "みんなの投票"
+        items:
+          - title: "音ゲー中に飲むもの"
+            desc: "新しい投票テーマ「音ゲー中の飲み物」を追加しました！\nDDRとそれ以外の機種で分けて投票できます。"
+      - heading: "軽微な改善と修正"
+        items:
+          - title: "機能改善"
+            list:
+              - "統計Tierの「データ不足」の段でも、達成状況が分かるようにしました"
+              - "[SDVX] 楽曲詳細のフレンドのスコアにも、MAX-表示の設定を反映するようにしました"
+          - title: "不具合修正"
+            list:
+              - "前回の同期以降に初めてプレーした譜面が「今日の成果」に表示されない不具合を修正しました"
+              - "[SDVX] CSV同期でNABLAの譜面を取り込めない不具合を修正しました"
+              - "[POPN] 同名曲がある場合に、譜面の記録を取り込めないことがある不具合を修正しました"
+  en:
+    title: "More kinds of Stats tiers"
+    sections:
+      - heading: "Tier List"
+        items:
+          - title: "Stats tiers by score"
+            desc: "You can now build a tier list from the share of players who reached a score you choose!\nUse it as a guide to how hard a chart is to score on, not just to clear."
+            list:
+              - "Tap the metric button at the bottom left of the Stats tier (such as “Clear”) to choose a target score (achievement rate for GITADORA)"
+              - "Charts where you have reached the target score get an achieved mark"
+            media: {type: video, src: 261225-v1413score-tier.mp4, poster: 261225-v1413score-tier.jpg}
+          - title: "Filter out GP early access songs"
+            games: [DDR]
+            desc: "You can now hide GP early access songs from the tier list."
+            media: {type: image, src: 261225-v1413gp-gp.jpg}
+      - heading: "Song list"
+        items:
+          - title: "Sort by date added"
+            desc: "You can now sort the song list by the date songs and charts were added."
+            list:
+              - "While sorted by date added, each chart also shows its date added"
+              - "Songs whose date added is unknown are placed by the launch date of their version (we could not find every date, and plan to improve this)"
+            media: {type: video, src: 261225-v1413added.mp4, poster: 261225-v1413added.jpg}
+      - heading: "Display settings"
+        items:
+          - title: "Hide overall top % and strong/weak"
+            desc: "You can now hide the overall top % and strong/weak labels from Display in Settings.\nEven when hidden, you can still filter and sort by strength."
+            media: {type: video, src: 261225-v1413hide.mp4, poster: 261225-v1413hide.jpg}
+      - heading: "Player polls"
+        items:
+          - title: "What you drink while playing"
+            desc: "We added a new poll theme: drinks while playing rhythm games!\nDDR and the other games are voted on separately."
+      - heading: "Minor improvements and fixes"
+        items:
+          - title: "Improvements"
+            list:
+              - "The “Not enough data” row of the Stats tier now also shows your progress"
+              - "[SDVX] The MAX- display setting now also applies to friends’ scores on the song details screen"
+          - title: "Bug fixes"
+            list:
+              - "Fixed charts played for the first time since the last sync not appearing in Today’s results"
+              - "[SDVX] Fixed NABLA charts not being imported by CSV sync"
+              - "[POPN] Fixed chart records sometimes not being imported when there are songs with the same name"
+  ko:
+    title: "통계 티어의 종류를 늘렸습니다"
+    sections:
+      - heading: "티어표"
+        items:
+          - title: "점수별 통계 티어"
+            desc: "지정한 점수 이상을 달성한 사람의 비율로 티어표를 만들 수 있게 되었습니다!\n클리어 난이도뿐 아니라 점수를 올릴 때의 난이도 기준으로도 쓸 수 있습니다."
+            list:
+              - "통계 티어 왼쪽 아래의 「클리어」 등의 버튼에서 목표 점수(GITADORA는 달성률)를 고를 수 있습니다"
+              - "목표 점수에 도달한 채보에는 달성 표시가 붙습니다"
+            media: {type: video, src: 261225-v1413score-tier.mp4, poster: 261225-v1413score-tier.jpg}
+          - title: "GP 선행곡 필터"
+            games: [DDR]
+            desc: "티어표에서 GP 선행곡을 제외할 수 있게 되었습니다."
+            media: {type: image, src: 261225-v1413gp-gp.jpg}
+      - heading: "곡 목록"
+        items:
+          - title: "곡·채보 추가일순 정렬"
+            desc: "곡 목록을 곡이나 채보가 추가된 날짜순으로 정렬할 수 있게 되었습니다."
+            list:
+              - "추가일순으로 볼 때는 각 채보의 추가일도 확인할 수 있습니다"
+              - "추가일을 알 수 없는 곡은 해당 버전의 가동일을 기준으로 정렬합니다(다 조사하지 못한 부분이라 앞으로 개선해 나갈 예정입니다)"
+            media: {type: video, src: 261225-v1413added.mp4, poster: 261225-v1413added.jpg}
+      - heading: "표시 설정"
+        items:
+          - title: "전체 상위%·강점/약점 표시 전환"
+            desc: "설정의 「표시」에서 전체 상위%와 강점·약점 표시를 숨길 수 있게 되었습니다.\n숨겨도 강점도로 필터링하거나 정렬하는 기능은 그대로 쓸 수 있습니다."
+            media: {type: video, src: 261225-v1413hide.mp4, poster: 261225-v1413hide.jpg}
+      - heading: "모두의 투표"
+        items:
+          - title: "리듬게임 중에 마시는 것"
+            desc: "새 투표 테마 「리듬게임 중의 음료」를 추가했습니다!\nDDR과 그 밖의 기종으로 나누어 투표할 수 있습니다."
+      - heading: "소소한 개선과 수정"
+        items:
+          - title: "기능 개선"
+            list:
+              - "통계 티어의 「데이터 부족」 단에서도 달성 상황을 알 수 있게 했습니다"
+              - "[SDVX] 곡 상세의 친구 점수에도 MAX- 표시 설정이 반영되도록 했습니다"
+          - title: "버그 수정"
+            list:
+              - "지난 동기화 이후 처음 플레이한 채보가 「오늘의 성과」에 표시되지 않던 문제를 수정했습니다"
+              - "[SDVX] CSV 동기화에서 NABLA 채보를 가져오지 못하던 문제를 수정했습니다"
+              - "[POPN] 같은 이름의 곡이 있을 때 채보 기록을 가져오지 못하는 경우가 있던 문제를 수정했습니다"
+  zh:
+    title: "統計Tier的種類更豐富了"
+    sections:
+      - heading: "Tier表"
+        items:
+          - title: "依分數的統計Tier"
+            desc: "現在可以依「達到指定分數以上的玩家比例」來製作Tier表了！\n不只是通關難度，也能作為提升分數時的難度參考。"
+            list:
+              - "可從統計Tier左下角的「通關」等按鈕選擇目標分數（GITADORA為達成率）"
+              - "自己已達到目標分數的譜面會附上已達成標記"
+            media: {type: video, src: 261225-v1413score-tier.mp4, poster: 261225-v1413score-tier.jpg}
+          - title: "篩選GP搶先曲"
+            games: [DDR]
+            desc: "現在可以從Tier表中排除GP搶先曲。"
+            media: {type: image, src: 261225-v1413gp-gp.jpg}
+      - heading: "樂曲一覽"
+        items:
+          - title: "依曲目・譜面的新增日期排序"
+            desc: "樂曲一覽現在可以依曲目或譜面的新增日期排序。"
+            list:
+              - "依新增日期顯示時，也能查看各譜面的新增日期"
+              - "新增日期不明的曲目，會以該版本的上線日為基準排序（這部分尚未查清，今後會持續改善）"
+            media: {type: video, src: 261225-v1413added.mp4, poster: 261225-v1413added.jpg}
+      - heading: "顯示設定"
+        items:
+          - title: "切換整體前%・擅長／不擅長的顯示"
+            desc: "現在可以在設定的「顯示」中隱藏整體前%與擅長・不擅長的顯示。\n即使隱藏，依擅長度篩選與排序仍可照常使用。"
+            media: {type: video, src: 261225-v1413hide.mp4, poster: 261225-v1413hide.jpg}
+      - heading: "大家的投票"
+        items:
+          - title: "玩音遊時喝什麼"
+            desc: "新增了投票主題「玩音遊時的飲料」！\nDDR與其他機種分開投票。"
+      - heading: "細部改善與修正"
+        items:
+          - title: "功能改善"
+            list:
+              - "統計Tier的「資料不足」段也能看到達成狀況了"
+              - "[SDVX] 樂曲詳細中好友的分數也會套用MAX-顯示的設定"
+          - title: "錯誤修正"
+            list:
+              - "修正上次同步後首次遊玩的譜面不會顯示在「今天的成果」中的問題"
+              - "[SDVX] 修正CSV同步無法匯入NABLA譜面的問題"
+              - "[POPN] 修正有同名曲時，有時無法匯入譜面記錄的問題"
 - id: "v1-4-12"
   kind: release
   version: "1.4.12"

@@ -1279,7 +1279,7 @@
 - id: "v1-4-13"
   kind: release
   version: "1.4.13"
-  date: "2026-12-25"
+  date: "2026-12-20"
   ja:
     title: "統計Tierの種類を拡充しました"
     sections:
@@ -1290,11 +1290,11 @@
             list:
               - "統計Tierの左下にある「クリア難度」などのボタンから、目標とするスコア（GITADORAは達成率）を選べます"
               - "自分が目標スコアに到達している譜面には、達成済のマークが付きます"
-            media: {type: video, src: 261225-v1413score-tier.mp4, poster: 261225-v1413score-tier.jpg}
+            media: {type: video, src: 261220-v1413score-tier.mp4, poster: 261220-v1413score-tier.jpg}
           - title: "GP先行曲の絞り込み"
             games: [DDR]
             desc: "Tier表からGP先行曲を除外できるようにしました。"
-            media: {type: image, src: 261225-v1413gp-gp.jpg}
+            media: {type: image, src: 261220-v1413gp-gp.jpg}
       - heading: "楽曲一覧"
         items:
           - title: "曲・譜面の追加日順で並べ替え"
@@ -1302,12 +1302,12 @@
             list:
               - "追加日順で表示している時は、各譜面の追加日も確認できます"
               - "追加日が不明な曲は、そのバージョンの稼働日を基準に並べます（調べきれなかった部分なので、今後改善していきたいと思っています）"
-            media: {type: video, src: 261225-v1413added.mp4, poster: 261225-v1413added.jpg}
+            media: {type: video, src: 261220-v1413added.mp4, poster: 261220-v1413added.jpg}
       - heading: "表示設定"
         items:
           - title: "全体の上位%・得意／苦手の表示切り替え"
             desc: "設定の「表示」から、全体の上位%や得意・苦手の表示を隠せるようにしました。\n非表示にしていても、得意度での絞り込みや並べ替えは引き続き使えます。"
-            media: {type: video, src: 261225-v1413hide.mp4, poster: 261225-v1413hide.jpg}
+            media: {type: video, src: 261220-v1413hide.mp4, poster: 261220-v1413hide.jpg}
       - heading: "みんなの投票"
         items:
           - title: "音ゲー中に飲むもの"
@@ -1333,11 +1333,11 @@
             list:
               - "Tap the metric button at the bottom left of the Stats tier (such as “Clear”) to choose a target score (achievement rate for GITADORA)"
               - "Charts where you have reached the target score get an achieved mark"
-            media: {type: video, src: 261225-v1413score-tier.mp4, poster: 261225-v1413score-tier.jpg}
+            media: {type: video, src: 261220-v1413score-tier.mp4, poster: 261220-v1413score-tier.jpg}
           - title: "Filter out GP early access songs"
             games: [DDR]
             desc: "You can now hide GP early access songs from the tier list."
-            media: {type: image, src: 261225-v1413gp-gp.jpg}
+            media: {type: image, src: 261220-v1413gp-gp.jpg}
       - heading: "Song list"
         items:
           - title: "Sort by date added"
@@ -1345,12 +1345,12 @@
             list:
               - "While sorted by date added, each chart also shows its date added"
               - "Songs whose date added is unknown are placed by the launch date of their version (we could not find every date, and plan to improve this)"
-            media: {type: video, src: 261225-v1413added.mp4, poster: 261225-v1413added.jpg}
+            media: {type: video, src: 261220-v1413added.mp4, poster: 261220-v1413added.jpg}
       - heading: "Display settings"
         items:
           - title: "Hide overall top % and strong/weak"
             desc: "You can now hide the overall top % and strong/weak labels from Display in Settings.\nEven when hidden, you can still filter and sort by strength."
-            media: {type: video, src: 261225-v1413hide.mp4, poster: 261225-v1413hide.jpg}
+            media: {type: video, src: 261220-v1413hide.mp4, poster: 261220-v1413hide.jpg}
       - heading: "Player polls"
         items:
           - title: "What you drink while playing"
@@ -1376,11 +1376,11 @@
             list:
               - "통계 티어 왼쪽 아래의 「클리어」 등의 버튼에서 목표 점수(GITADORA는 달성률)를 고를 수 있습니다"
               - "목표 점수에 도달한 채보에는 달성 표시가 붙습니다"
-            media: {type: video, src: 261225-v1413score-tier.mp4, poster: 261225-v1413score-tier.jpg}
+            media: {type: video, src: 261220-v1413score-tier.mp4, poster: 261220-v1413score-tier.jpg}
           - title: "GP 선행곡 필터"
             games: [DDR]
             desc: "티어표에서 GP 선행곡을 제외할 수 있게 되었습니다."
-            media: {type: image, src: 261225-v1413gp-gp.jpg}
+            media: {type: image, src: 261220-v1413gp-gp.jpg}
       - heading: "곡 목록"
         items:
           - title: "곡·채보 추가일순 정렬"
@@ -1388,12 +1388,12 @@
             list:
               - "추가일순으로 볼 때는 각 채보의 추가일도 확인할 수 있습니다"
               - "추가일을 알 수 없는 곡은 해당 버전의 가동일을 기준으로 정렬합니다(다 조사하지 못한 부분이라 앞으로 개선해 나갈 예정입니다)"
-            media: {type: video, src: 261225-v1413added.mp4, poster: 261225-v1413added.jpg}
+            media: {type: video, src: 261220-v1413added.mp4, poster: 261220-v1413added.jpg}
       - heading: "표시 설정"
         items:
           - title: "전체 상위%·강점/약점 표시 전환"
             desc: "설정의 「표시」에서 전체 상위%와 강점·약점 표시를 숨길 수 있게 되었습니다.\n숨겨도 강점도로 필터링하거나 정렬하는 기능은 그대로 쓸 수 있습니다."
-            media: {type: video, src: 261225-v1413hide.mp4, poster: 261225-v1413hide.jpg}
+            media: {type: video, src: 261220-v1413hide.mp4, poster: 261220-v1413hide.jpg}
       - heading: "모두의 투표"
         items:
           - title: "리듬게임 중에 마시는 것"
@@ -1419,11 +1419,11 @@
             list:
               - "可從統計Tier左下角的「通關」等按鈕選擇目標分數（GITADORA為達成率）"
               - "自己已達到目標分數的譜面會附上已達成標記"
-            media: {type: video, src: 261225-v1413score-tier.mp4, poster: 261225-v1413score-tier.jpg}
+            media: {type: video, src: 261220-v1413score-tier.mp4, poster: 261220-v1413score-tier.jpg}
           - title: "篩選GP搶先曲"
             games: [DDR]
             desc: "現在可以從Tier表中排除GP搶先曲。"
-            media: {type: image, src: 261225-v1413gp-gp.jpg}
+            media: {type: image, src: 261220-v1413gp-gp.jpg}
       - heading: "樂曲一覽"
         items:
           - title: "依曲目・譜面的新增日期排序"
@@ -1431,12 +1431,12 @@
             list:
               - "依新增日期顯示時，也能查看各譜面的新增日期"
               - "新增日期不明的曲目，會以該版本的上線日為基準排序（這部分尚未查清，今後會持續改善）"
-            media: {type: video, src: 261225-v1413added.mp4, poster: 261225-v1413added.jpg}
+            media: {type: video, src: 261220-v1413added.mp4, poster: 261220-v1413added.jpg}
       - heading: "顯示設定"
         items:
           - title: "切換整體前%・擅長／不擅長的顯示"
             desc: "現在可以在設定的「顯示」中隱藏整體前%與擅長・不擅長的顯示。\n即使隱藏，依擅長度篩選與排序仍可照常使用。"
-            media: {type: video, src: 261225-v1413hide.mp4, poster: 261225-v1413hide.jpg}
+            media: {type: video, src: 261220-v1413hide.mp4, poster: 261220-v1413hide.jpg}
       - heading: "大家的投票"
         items:
           - title: "玩音遊時喝什麼"

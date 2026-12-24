@@ -52,9 +52,13 @@ function measure() {
     const keep = bar.textContent;
     for (const f of root.querySelectorAll('.rv-slide')) {
       bar.textContent = f.dataset.num + '　' + f.dataset.title;
+      bar.style.fontFeatureSettings = '';
+      if (bar.scrollWidth > bar.clientWidth) bar.style.fontFeatureSettings = '"palt"'; // release.js と同じ詰め方
       if (bar.scrollWidth > bar.clientWidth + 1) out.ellipsis.push(`${f.dataset.num}「${f.dataset.title}」 ${bar.scrollWidth}px / ${bar.clientWidth}px`);
     }
     bar.textContent = keep;
+    bar.style.fontFeatureSettings = '';
+    if (bar.scrollWidth > bar.clientWidth) bar.style.fontFeatureSettings = '"palt"';
   }
   for (const s of root.querySelectorAll('.rs-slide')) {
     out.slides++;

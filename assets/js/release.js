@@ -29,6 +29,9 @@
         if (j === index) { r.setAttribute('aria-current', 'true'); } else { r.removeAttribute('aria-current'); }
       });
       title.textContent = slides[index].dataset.num + '　' + slides[index].dataset.title;
+      // 題が帯に入らない時だけ、カッコなどの余白を詰める（「…」で省かない。check_layout.cjs も同じ詰め方で測る）
+      title.style.fontFeatureSettings = '';
+      if (title.scrollWidth > title.clientWidth) title.style.fontFeatureSettings = '"palt"';
       pos.textContent = slides[index].dataset.num;
     };
     rows.forEach(function (r, j) {

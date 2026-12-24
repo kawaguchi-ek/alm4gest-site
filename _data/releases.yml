@@ -1279,7 +1279,7 @@
 - id: "v1-4-14"
   kind: release
   version: "1.4.14"
-  date: "2026-12-31"
+  date: "2026-12-25"
   ja:
     title: "2026年の振り返りができるようになりました"
     sections:
@@ -1291,7 +1291,7 @@
               - "プレー日数・自己ベストの更新数・機種ごとの成長・特に上達した曲などを確認できます"
               - "好きな項目・機種を選んで、1枚の画像にまとめて共有できます"
               - "アプリ起動時の案内、またはプロフィール右上のカレンダーアイコンから開けます"
-            media: {type: video, src: 261231-v1414recap-2026.mp4, poster: 261231-v1414recap-2026.jpg}
+            media: {type: video, src: 261225-v1414recap-2026.mp4, poster: 261225-v1414recap-2026.jpg}
       - heading: "スコアタ"
         items:
           - title: "未提出の課題曲を確認"
@@ -1299,7 +1299,7 @@
             list:
               - "スコアタの課題曲を「すべて」「未提出」「提出済み」で絞り込めます"
               - "楽曲一覧でも、参加中のすべてのスコアタを対象に未提出の曲を絞り込めます（複数のスコアタに参加している時などに使えます）"
-            media: {type: video, src: 261231-v1414submit.mp4, poster: 261231-v1414submit.jpg}
+            media: {type: video, src: 261225-v1414submit.mp4, poster: 261225-v1414submit.jpg}
       - heading: "楽曲一覧・楽曲詳細"
         items:
           - title: "譜面ごとのTierの表示・並べ替え"
@@ -1307,7 +1307,7 @@
             list:
               - "自分と同じ実力帯・全プレイヤーの両方の統計を確認できます"
               - "楽曲一覧に「Tier順」を追加しました。レベル内で難しい曲・易しい曲を探す際などに使えます"
-            media: {type: video, src: 261231-v1414tier-tier.mp4, poster: 261231-v1414tier-tier.jpg}
+            media: {type: video, src: 261225-v1414tier-tier.mp4, poster: 261225-v1414tier-tier.jpg}
           - title: "フレアランク・クリアメダルの分布"
             games: [DDR, "pop'n"]
             desc: "楽曲一覧の統計情報を拡充しました。"
@@ -1358,7 +1358,7 @@
               - "See your days played, number of personal bests, growth in each game, most improved songs and more"
               - "Pick the sections and games you like and share them as a single image"
               - "Open it from the prompt when the app starts, or from the calendar icon at the top right of your profile"
-            media: {type: video, src: 261231-v1414recap-2026.mp4, poster: 261231-v1414recap-2026.jpg}
+            media: {type: video, src: 261225-v1414recap-2026.mp4, poster: 261225-v1414recap-2026.jpg}
       - heading: "Score Attack"
         items:
           - title: "Check your unsent songs"
@@ -1366,7 +1366,7 @@
             list:
               - "Filter a Score Attack's songs by All, Unsent or Sent"
               - "In the song list, you can also filter by unsent songs across every Score Attack you've joined (handy when you're in more than one)"
-            media: {type: video, src: 261231-v1414submit.mp4, poster: 261231-v1414submit.jpg}
+            media: {type: video, src: 261225-v1414submit.mp4, poster: 261225-v1414submit.jpg}
       - heading: "Song list and song details"
         items:
           - title: "See and sort by the tier of each chart"
@@ -1374,7 +1374,7 @@
             list:
               - "See stats for both players in your band and all players"
               - "Added “Tier order” to the song list. Use it to find the harder or easier songs within a level"
-            media: {type: video, src: 261231-v1414tier-tier.mp4, poster: 261231-v1414tier-tier.jpg}
+            media: {type: video, src: 261225-v1414tier-tier.mp4, poster: 261225-v1414tier-tier.jpg}
           - title: "Flare rank and clear medal distributions"
             games: [DDR, "pop'n"]
             desc: "We expanded the stats shown in the song list."
@@ -1425,7 +1425,7 @@
               - "플레이 일수, 자기 베스트 갱신 수, 기종별 성장, 특히 실력이 오른 곡 등을 확인할 수 있습니다"
               - "원하는 항목과 기종을 골라 이미지 한 장으로 공유할 수 있습니다"
               - "앱을 시작할 때의 안내나 프로필 오른쪽 위의 달력 아이콘에서 열 수 있습니다"
-            media: {type: video, src: 261231-v1414recap-2026.mp4, poster: 261231-v1414recap-2026.jpg}
+            media: {type: video, src: 261225-v1414recap-2026.mp4, poster: 261225-v1414recap-2026.jpg}
       - heading: "스코어 어택"
         items:
           - title: "미제출 과제곡 확인"
@@ -1433,7 +1433,7 @@
             list:
               - "스코어 어택의 과제곡을 ‘전체’ ‘미제출’ ‘제출 완료’로 좁힐 수 있습니다"
               - "악곡 목록에서도 참가 중인 모든 스코어 어택을 대상으로 미제출 곡을 좁힐 수 있습니다 (여러 스코어 어택에 참가 중일 때 편리합니다)"
-            media: {type: video, src: 261231-v1414submit.mp4, poster: 261231-v1414submit.jpg}
+            media: {type: video, src: 261225-v1414submit.mp4, poster: 261225-v1414submit.jpg}
       - heading: "악곡 목록·곡 상세"
         items:
           - title: "채보별 티어 표시와 정렬"
@@ -1441,7 +1441,7 @@
             list:
               - "나와 같은 실력대와 전체 플레이어, 두 가지 통계를 모두 확인할 수 있습니다"
               - "악곡 목록에 ‘Tier순’을 추가했습니다. 레벨 안에서 어려운 곡이나 쉬운 곡을 찾을 때 쓸 수 있습니다"
-            media: {type: video, src: 261231-v1414tier-tier.mp4, poster: 261231-v1414tier-tier.jpg}
+            media: {type: video, src: 261225-v1414tier-tier.mp4, poster: 261225-v1414tier-tier.jpg}
           - title: "플레어 랭크·클리어 메달 분포"
             games: [DDR, "pop'n"]
             desc: "악곡 목록의 통계 정보를 늘렸습니다."
@@ -1492,7 +1492,7 @@
               - "可查看遊玩天數、個人最佳的更新次數、各機種的成長、進步最多的曲目等"
               - "可選擇喜歡的項目與機種，整理成一張圖片分享"
               - "可從App啟動時的提示，或個人檔案右上角的日曆圖示開啟"
-            media: {type: video, src: 261231-v1414recap-2026.mp4, poster: 261231-v1414recap-2026.jpg}
+            media: {type: video, src: 261225-v1414recap-2026.mp4, poster: 261225-v1414recap-2026.jpg}
       - heading: "分數挑戰"
         items:
           - title: "查看未提交的指定曲"
@@ -1500,7 +1500,7 @@
             list:
               - "分數挑戰的指定曲可依「全部」「未提交」「已提交」篩選"
               - "在樂曲列表中，也能以參加中的所有分數挑戰為對象，篩選未提交的曲目（同時參加多個分數挑戰時很方便）"
-            media: {type: video, src: 261231-v1414submit.mp4, poster: 261231-v1414submit.jpg}
+            media: {type: video, src: 261225-v1414submit.mp4, poster: 261225-v1414submit.jpg}
       - heading: "樂曲列表・樂曲詳情"
         items:
           - title: "各譜面的Tier顯示與排序"
@@ -1508,7 +1508,7 @@
             list:
               - "可查看與自己同段位玩家及全體玩家兩種統計"
               - "樂曲列表新增「Tier順」。想在同等級內尋找較難或較簡單的曲目時可以使用"
-            media: {type: video, src: 261231-v1414tier-tier.mp4, poster: 261231-v1414tier-tier.jpg}
+            media: {type: video, src: 261225-v1414tier-tier.mp4, poster: 261225-v1414tier-tier.jpg}
           - title: "FLARE RANK・通關獎章的分布"
             games: [DDR, "pop'n"]
             desc: "樂曲列表的統計資訊更豐富了。"

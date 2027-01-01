@@ -1,0 +1,10 @@
+{%- comment %}
+共有リンクの受け口に来た回数の計測（ALM-345）。すぐアプリやストアへ移るので、移る前に送る。
+共有コードを送らないように、ページの名前は呼ぶ側が固定で渡し、前のページの欄（Referer）も住所の頭だけにする。
+LINE の中のブラウザは同じページを開き直すので、開き直した後の1回だけを数える。
+{% endcomment -%}
+<meta name="referrer" content="strict-origin">
+<script>(function(){try{if(/ Line\//.test(navigator.userAgent)&&!/[?&]openExternalBrowser=1/.test(location.search))return;
+if(localStorage.getItem('pv-stop')||/(^|; )pv_stop=/.test(document.cookie))return}catch(e){}
+try{var t=Date.now(),r='';crypto.getRandomValues(new Uint8Array(8)).forEach(function(x){r+=(x+256).toString(16).slice(1)});
+navigator.sendBeacon('/v1/pv',JSON.stringify({t:'site',b:t.toString(36)+'-'+r,s:t,l:'ja',e:[['{{ include.page }}',t]]}))}catch(e){}})();</script>

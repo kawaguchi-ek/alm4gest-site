@@ -1,0 +1,22 @@
+{%- comment %}
+見られた回数と人数の計測（ALM-345）。自分の受け口 /v1/pv へ、ページの道・見た時刻・言語だけを送る。
+- 住所の ? と # の後ろは送らない（location.pathname だけ）
+- 乱数と止めた印は受け口が置く Cookie。台本が読めるのは止めた印（pv_stop）だけ
+- アプリで止めた人は、アプリが ?pv=0 を付けて開く
+- 止める操作が受け口に届かなかった時は localStorage の pv-stop に残し、次に開いた時に伝え直す
+{% endcomment -%}
+<script>(function(){var d=document,U='/v1/pv',K='pv-stop',off=/[?&]pv=0(&|$)/.test(location.search);
+function keep(v){try{v?localStorage.setItem(K,v):localStorage.removeItem(K)}catch(e){}}
+function kept(){try{return localStorage.getItem(K)}catch(e){}}
+function mark(){return /(^|; )pv_stop=/.test(d.cookie)}
+function tell(stop){return fetch(U,{method:'POST',body:JSON.stringify({t:'site',stop:stop})}).then(function(r){if(!r.ok)throw 0})}
+function see(){if(off||window.pvMoved||kept()||mark()||!navigator.sendBeacon)return;var t=Date.now(),r='';crypto.getRandomValues(new Uint8Array(8)).forEach(function(x){r+=(x+256).toString(16).slice(1)});
+navigator.sendBeacon(U,JSON.stringify({t:'site',b:t.toString(36)+'-'+r,s:t,l:d.documentElement.lang.slice(0,2),e:[[location.pathname,t]]}))}
+function shown(){if(d.prerendering||d.visibilityState!=='visible'){d.addEventListener('visibilitychange',shown,{once:true});return}see()}
+if(kept())tell(1).then(function(){if(mark())keep()}).catch(function(){});
+else if(mark()&&/(^|; )pv_stop=(\d+)/.test(d.cookie)&&Date.now()/864e5-RegExp.$2>30)tell(1).catch(function(){});
+shown();addEventListener('pageshow',function(e){if(e.persisted)shown()});
+d.addEventListener('DOMContentLoaded',function(){d.querySelectorAll('[data-pv-stop]').forEach(function(b){
+function draw(){var s=!!(kept()||mark());b.textContent=s?b.dataset.pvStart:b.dataset.pvStop;b.setAttribute('aria-pressed',s);b.hidden=off}
+draw();b.addEventListener('click',function(){var s=!(kept()||mark());b.disabled=true;if(s)keep('1');
+tell(s?1:0).then(function(){if(!s||mark())keep()}).catch(function(){}).then(function(){b.disabled=false;draw()})})})})})();</script>

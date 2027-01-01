@@ -6,11 +6,11 @@ title: "ALM4GEST Privacy Policy"
 Last updated: January 1, 2027
 
 Takahiro Kawaguchi (@ekarunian, the "Operator") sets out below how user information is handled in the mobile application "ALM4GEST" and its browser version (the "Web Version"; together, the "App").
-The parts about "page view records" also apply to visitors to our website (alm4gest.com) and our product page (kawaguchi-ek.github.io/shop).
+The provisions of this policy on page view measurement (section 2) also apply to visitors to our website (alm4gest.com) and our product page (kawaguchi-ek.github.io/shop).
 
 ## 1. Information we collect
 
-The App collects the following information.
+The App collects the following information. The table also includes information collected for page view measurement.
 
 | Information | Details | When it is collected |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ The App collects the following information.
 | Friend data | Your friend code, your relationships with other users (requests, approvals, removals, blocks), and the version of the notice you agreed to | When syncing, when you link with the Web Version, and when you use the friend feature (sent as described in section 5) |
 | Crash information | Error details, where the error occurred, device model, and OS version when the App terminates unexpectedly | When the App crashes |
 | Usage information | App launches, screens viewed, sync runs and their results (games covered, records fetched, time taken, and the result of comparing values on the official site with the App's own calculation), the start of first-time setup and whether a first record was saved, device model, OS version, country, App version, and an identifier assigned per installation (this is not the advertising identifier) | While you use the App |
-| Page view records | Names of the screens and pages you viewed, when you viewed them, language, app version, and a random number used to tell whether views came from the same device or browser ("Page view records" in section 2) | When you open a screen or page in the mobile app, the Web Version, our website, or our product page |
+| Browsing history | Names of the screens and pages viewed, date and time of viewing, language, app version, and a measurement identifier (an identifier generated at random for each device or browser) | After measurement has started, when a screen or page is displayed in the mobile app, the Web Version, our website, or our product page, except while measurement is stopped (see "Page view measurement" in section 2 for details) |
 | Advertising identifier | IDFA on iOS, advertising ID on Android | When ads are shown (except when you do not grant permission on iOS or do not consent in the European Economic Area and similar regions; see section 7) |
 | Information involved in delivering ads | IP address (which may be used to estimate your approximate location), information about ads shown and your interactions with them, and diagnostic information | When the mobile app shows ads (collected automatically by AdMob) |
 | Score attack data | Title, charts, period, and banner image; participants' player names, submitted scores, and result images | When you host or join a score attack |
@@ -33,7 +33,7 @@ The App collects the following information.
 | Web Version link data | Type of the linked browser (for example, "Mac / Chrome"), when it was linked, and when it was last used | When you link the mobile app with the Web Version |
 | Support purchase data | The store transaction number or purchase token that identifies your support subscription, and its expiry date | While you have an active support subscription and are linked with the Web Version |
 | Cookies and similar | Identifiers that advertising companies store in your browser | When ads are shown in the Web Version (section 7) |
-| Cookies and similar for page view records | The random number for page view records, and a mark showing that you stopped measurement. The Operator stores these in your browser | When you open the Web Version, our website, or our product page, and when you stop measurement |
+| Cookies and similar technologies for measurement | The measurement identifier and your choice to stop measurement, stored in your browser | When a new measurement identifier is generated, or when you stop measurement, in the Web Version, on our website, or on our product page (see "Page view measurement" in section 2) |
 | AP records | Your AP total, when and how you earned AP, and the charts on which you set a new personal best | When you earn AP |
 | Bingo data | The title and contents of bingo cards you make, the creator's player name, and whether you have joined, completed, or liked a card | When you make or join a bingo card |
 | Voting data | Your poll votes, ratings, and comments, and your votes in "Community lane picks" (other users are not shown whose votes, ratings, or comments they are) | When you vote or comment |
@@ -42,11 +42,11 @@ The App collects the following information.
 | Health data | Body weight, body fat percentage, and active energy | Only if you turn on the health app link (Health on iOS, Health Connect on Android), when you open the App and when you open the weight entry screen |
 
 The App does not collect your e-amusement login ID, password, or other credentials.
-The Web Version does not collect crash information, usage information, advertising identifiers, notification addresses, or health data. It does collect page view records.
+The Web Version does not collect crash information, usage information, advertising identifiers, notification addresses, or health data.
 
 ## 2. Where data is stored and sent
 
-1. Collected information is first stored in a database on your device (in the Web Version, in your browser's storage).
+1. Collected information (except browsing history and cookies and similar technologies for measurement) is first stored in a database on your device (in the Web Version, in your browser's storage).
 2. When a sync completes, the play data and player identifiers obtained from that sync are sent to a server managed by the Operator, for the purpose of building all-player statistics.
 3. Data sent to the server is stored in a private area and is never published or provided to third parties in its raw form.
    The only exceptions are a tier list that you choose to publish yourself (section 4), the records written out for your friends and your profile (section 5), and content you send for other users to see, such as score attacks, challenges, bingo cards, community tips, and poll comments.
@@ -57,18 +57,28 @@ The Web Version does not collect crash information, usage information, advertisi
 6. In the Web Version, syncing takes place inside your own browser: it reads the pages of the official site when you press the bookmark there.
    The records it reads are sent to the server as described in item 2 while the Web Version is linked with the mobile app. Records synced before linking are also sent after you link.
 
-### Page view records
+### Page view measurement
 
-These records are used to count how many times, and by how many people, each screen and page was viewed.
+The Operator collects browsing history to count the views and users of each screen and page, and to determine the extent of the impact of problems ("measurement").
+On our website, measurement starts when this "Page view measurement" section is published. In the mobile app, the Web Version, and our product page, measurement starts only after a way to stop it has been made available there.
 
-1. The records are sent to a server managed by the Operator. They are not sent to Google Analytics or to advertising companies.
-2. As for what you viewed, only the name of the screen or page is recorded. What you opened in them (such as a particular chart, friend, or score attack) and the codes in shared links are not recorded. The records are not linked to your player code, player name, or friend code.
-3. Your IP address is used only to determine your country and to prevent large numbers of requests in a short time. It is not stored.
-4. The random number is replaced if it is not used for 90 days. For connections from the European Economic Area, the United Kingdom, and Switzerland, and for connections whose country is unknown, no number is created and only the number of views is counted.
-5. You can stop measurement at any time. When you do, the number stored on your device or in your browser is deleted and no further records are sent. Records sent before you stopped are kept for the period in section 10. In a browser, this applies only to the site and the browser in which you stopped it.
-   You can stop it with the button below on our website, in the settings of the mobile app and the Web Version, and at the bottom of our product page. If you view the product page in Safari, measurement starts again if you do not open the page for 7 days.
-   Measurement starts again if you delete cookies or other site data, or if you do not open our website or the Web Version for 400 days. If that happens, please stop it again.
-6. In the mobile app and the Web Version, recording starts with the version that lets you stop measurement in the settings. On our product page, recording starts once the button to stop measurement is available at the bottom of the page.
+1. Browsing history is sent to a server that the Operator manages using Cloudflare's services. It is not sent to Google Analytics or to advertising companies.
+   The "usage information" in section 1 and the advertising information in section 7 are collected separately. Stopping measurement does not stop their collection.
+2. Browsing history does not include the content displayed, such as charts, friends, or score attacks, or the codes in shared links. It is not linked to your player code, player name, or friend code.
+3. The IP address received when measurement data is sent is used only to determine the country of the connection and to prevent large numbers of requests in a short time. It is not stored.
+4. The number of users is counted based on measurement identifiers. A measurement identifier expires if it is not used for 90 days, and a new one is generated the next time measurement takes place.
+   For connections from the European Economic Area, the United Kingdom, and Switzerland, and for connections whose country cannot be determined, no measurement identifier is generated and only views are counted.
+5. Once measurement has started, you can stop it at any time by selecting "Stop measurement" in the places below. To resume it, select "Resume measurement" in the same place.
+   - Our website: the button at the end of "Page view measurement" on this page
+   - The mobile app and the Web Version: the settings screen
+   - Our product page: the bottom of the page
+6. When you stop measurement, the measurement identifier is deleted and browsing history is no longer sent. Browsing history sent before you stopped is kept, and used for counting, until the retention period in section 10 ends.
+   Stopping measurement does not limit any features of the App, our website, or our product page.
+7. Your choice to stop applies separately to each device in the mobile app, and separately to each combination of site and browser in the Web Version, our website, and our product page.
+   In the following cases, your choice is lost and measurement resumes the next time you open the site. To keep it stopped, select "Stop measurement" again.
+   - You delete cookies or other site data
+   - You do not open our website or the Web Version for 400 days
+   - You use Safari and do not open our product page for 7 days
 
 <button type="button" class="pv-toggle" hidden data-pv-stop="Stop measurement" data-pv-start="Resume measurement"></button>
 
@@ -157,9 +167,9 @@ Data sent to the server is used only for the following purposes.
 8. Checking whether a support subscription is active and turning off ads in the Web Version
 9. Providing score attacks, challenges, bingo, voting, community tips, AP, and notifications, and translating text written by users
 10. Responding to feedback and detecting problems
-11. Counting how many times, and by how many people, screens and pages were viewed ("Page view records" in section 2)
+11. Counting the views and users of each screen and page, and determining the extent of the impact of problems ("Page view measurement" in section 2). Browsing history is used only for this purpose
 
-When statistics are compiled and delivered, player codes are converted into an anonymous ID via an irreversible hash, and no player code or player name is included in the delivered data.
+When all-player statistics are compiled and delivered, player codes are converted into an anonymous ID via an irreversible hash, and no player code or player name is included in the delivered data.
 No individual user's scores are ever delivered in a form that identifies that person.
 
 ## 7. Advertising
@@ -195,12 +205,12 @@ Ads are not shown to users who have an active support subscription and are linke
 ## 8. Service providers
 
 Except where required by law, the Operator does not provide or sell collected information to third parties.
-However, the App uses the following services to operate, and information is processed by them within the scope of each purpose.
+However, the following services are used to operate the App and for page view measurement, and information is processed by them within the scope of each purpose.
 
 | Service | Purpose | Information processed |
 | --- | --- | --- |
-| Cloud storage provider | Storing data | Play data, player identifiers, backup data, published tier lists, friend data, data stored by linking with the Web Version, support purchase data, images and videos attached to feedback, and other data stored on the server |
-| Cloudflare | Receiving, storing, and aggregating page view records | Page view records, and connection information such as the IP address |
+| Cloud storage provider | Storing data | Play data, player identifiers, backup data, published tier lists, friend data, data stored by linking with the Web Version, support purchase data, images and videos attached to feedback, and other data stored on the server (except browsing history) |
+| Cloudflare | Receiving and storing browsing history | Browsing history, and the IP address received when measurement data is sent |
 | Google (AdMob) | Ad delivery, analytics, and fraud prevention in the mobile app | Advertising identifier, IP address, information about ads shown and your interactions with them, and diagnostic information |
 | Google (AdSense) | Delivering ads in the Web Version | Cookies and similar, and information about the page viewed |
 | i-mobile Co., Ltd. (i-mobile) | Delivering ads in the Web Version | Cookies and similar, and information about the page viewed |
@@ -234,12 +244,12 @@ The cloud storage provider is entrusted with storage only, and does not use this
 6. If you cannot open the App, you can also request deletion from the [deletion request page](/en/delete).
 7. Usage information is not linked to your player code, so we cannot delete it for an individual user.
    What is stored in Google Analytics is deleted automatically once Google's retention period has passed.
-   We cannot delete page view records for an individual user either, because we cannot tell whose they are. They are deleted automatically once the period in section 10 has passed.
+   Browsing history is also not linked to player codes or similar information, so we cannot identify the relevant records and cannot delete them individually. They are deleted automatically after the retention period in section 10.
 
 ## 10. Data retention
 
-Data stored on servers managed by the Operator and by service providers is kept only for the periods below, and is deleted automatically once the period has passed.
-Data with no set period is kept until you delete it in the App or we receive a deletion request under section 9.
+Data stored on servers and devices managed by the Operator, and data stored with service providers, is kept only for the periods below and is deleted automatically once the period has passed.
+Unless the table below states otherwise, data with no set period is kept until you delete it in the App or we receive a deletion request under section 9.
 For exceptions to "Until you stop using the friend feature", see item 5 of section 9.
 
 | Data | Retention period |
@@ -260,10 +270,11 @@ For exceptions to "Until you stop using the friend feature", see item 5 of secti
 | Translations of text written by users | Kept with no set period so that the same text is not translated again. No information about the writer is attached. They remain even if the original post is deleted |
 | Crash information | 90 days in Firebase Crashlytics. Copies in Google BigQuery: 60 days |
 | Usage information | In Google Analytics, according to its retention setting. Copies in Google BigQuery: no set period |
-| Page view records | 3 months on the server, and 90 days in the Operator's copy used for counting. After that, only the daily number of views and people for each screen and page is kept, with no set period |
+| Browsing history | On the server, 3 months after receipt. In the copy kept on the Operator's device for counting, 90 days after viewing |
+| Daily number of views and users for each screen and page | Kept with no set period. It does not include measurement identifiers and cannot be separated by user, so it is not covered by deletion requests |
 | Feedback content | Kept with no set period so that we can respond |
 | Images and videos attached to feedback | 7 days after receipt |
-| Data on your device, including health data | Until you uninstall the App (in the Web Version, until you delete the browser's site data) |
+| Data on your device, including health data | Until you uninstall the App (in the Web Version, until you delete the browser's site data). For the measurement identifier and your choice to stop measurement, see "Page view measurement" in section 2 |
 
 ## 11. Changes to this policy
 

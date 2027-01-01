@@ -3,11 +3,11 @@ page_id: delete
 title: "ALM4GEST data deletion request"
 ---
 
-Last updated: December 28, 2026
+Last updated: January 1, 2027
 
 You can ask for data stored on the server for ALM4GEST (including its browser version, the "Web Version"; together, the "App") to be deleted.
 The App has no account sign-up with an email address or password.
-Data on the server is tied to the following identifiers.
+The server data you can ask us to delete, and the identifier each type is tied to, are as follows.
 
 | What is stored | Identifier it is tied to | How to delete it in the App |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ We delete the data within a reasonable period after receiving your request and r
 - Data tied to the identifier in your request is deleted from the server.
 - Statistics already aggregated so that no individual can be identified (per-chart average scores, clear rates, and similar) cannot be traced back to the original data, so they are not covered.
 - Usage information (Google Analytics for Firebase) is not linked to your player code, so we cannot delete it for an individual user. It is deleted automatically once Google's retention period has passed.
-- We cannot delete page view records for an individual user, because we cannot tell whose they are. They are deleted automatically once the period in section 10 of the privacy policy has passed.
+- Browsing history (such as the names of screens and pages viewed and the date and time) is not linked to player codes or similar information, so we cannot identify the relevant records and cannot delete them individually. They are deleted automatically after the retention period in section 10 of the privacy policy. You can stop any further browsing history from being sent as described in section 2 of the privacy policy.
 - Records that friends imported to their own devices while you were friends remain on those devices.
 
 See the [privacy policy](/en/privacy) for the full details.

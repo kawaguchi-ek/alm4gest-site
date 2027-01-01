@@ -3,7 +3,7 @@ page_id: privacy
 title: "ALM4GEST Privacy Policy"
 ---
 
-Last updated: January 1, 2027
+Last updated: January 2, 2027
 
 Takahiro Kawaguchi (@ekarunian, the "Operator") sets out below how user information is handled in the mobile application "ALM4GEST" and its browser version (the "Web Version"; together, the "App").
 The provisions of this policy on page view measurement (section 2) also apply to visitors to our website (alm4gest.com) and our product page (kawaguchi-ek.github.io/shop).
@@ -78,7 +78,7 @@ On our website, measurement starts when this "Page view measurement" section is 
    In the following cases, your choice is lost and measurement resumes the next time you open the site. To keep it stopped, select "Stop measurement" again.
    - You delete cookies or other site data
    - You do not open our website or the Web Version for 400 days
-   - You use Safari and do not open our product page for 7 days
+   - You use Safari or certain other browsers and do not interact with our product page for 7 days
 
 <button type="button" class="pv-toggle" hidden data-pv-stop="Stop measurement" data-pv-start="Resume measurement"></button>
 

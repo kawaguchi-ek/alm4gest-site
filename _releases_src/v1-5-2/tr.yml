@@ -1,0 +1,59 @@
+# 英・韓・中の訳。Claude が書く（川口さんは直さない）。
+# src は訳したときの日本語。原稿の日本語が変わった文は build が TODO に戻す。
+# アプリの用語は konami_score_app/lib/l10n/app_*.arb に合わせる。
+src:
+  title: IIDXの同期が止まった後も、最近の記録を取り込めるようにしました
+  sections:
+  - heading: 不具合修正
+    items:
+    - title: 同期が止まった後の記録の取り込み
+      desc: '公式サイトが一部の難易度の記録を返さずに同期が止まると、次に同期しても、新しく遊んだ曲の記録が入らないことがある不具合を修正しました。
+
+        ご不便をおかけし、申し訳ありませんでした。アプリを1.5.2に更新してから、もう一度同期してください。
+
+        iPhone版の1.5.2は、App Storeの審査が終わり次第公開されます。'
+      list:
+      - 同期が止まった後も、最近遊んだ曲の記録を取り込みます
+      - 公式サイトが返していない難易度の記録は、日を改めて同期すると続きから取り込みます
+en:
+  title: 'IIDX: recent plays now import even after a sync stops'
+  sections:
+  - heading: Bug fixes
+    items:
+    - title: Importing plays after a stopped sync
+      desc: 'Fixed an issue where, after a sync stopped because the official site did not return records for some levels, newly played songs could be missing from the next sync as well.
+
+        We apologize for the inconvenience. Please update to 1.5.2 and sync again.
+
+        The iPhone version of 1.5.2 will be released as soon as it passes App Store review.'
+      list:
+      - Records for recently played songs are now imported even after a sync has stopped
+      - For levels the official site did not return, sync again another day to get the rest
+ko:
+  title: 'IIDX: 동기화가 멈춘 뒤에도 최근 기록을 가져옵니다'
+  sections:
+  - heading: 버그 수정
+    items:
+    - title: 동기화가 멈춘 뒤의 기록 가져오기
+      desc: '공식 사이트에서 일부 난이도의 기록을 받지 못해 동기화가 멈추면, 다음에 동기화해도 새로 플레이한 곡의 기록을 가져오지 못할 수 있던 문제를 수정했습니다.
+
+        불편을 드려 죄송합니다. 앱을 1.5.2로 업데이트한 뒤 다시 동기화해 주세요.
+
+        iPhone용 1.5.2는 App Store 심사가 끝나는 대로 공개됩니다.'
+      list:
+      - 동기화가 멈춘 뒤에도 최근 플레이한 곡의 기록을 가져옵니다
+      - 공식 사이트에서 받지 못한 난이도의 기록은 다른 날 다시 동기화하면 이어서 가져옵니다
+zh:
+  title: IIDX：同步中止後，也能匯入最近的紀錄
+  sections:
+  - heading: 錯誤修正
+    items:
+    - title: 同步中止後的紀錄匯入
+      desc: '修正了同步因官方網站未回傳部分難度的紀錄而中止後，即使再次同步，新遊玩歌曲的紀錄仍可能無法匯入的問題。
+
+        造成不便，敬請見諒。請將應用程式更新至 1.5.2 後再次同步。
+
+        iPhone 版 1.5.2 將在 App Store 審查完成後推出。'
+      list:
+      - 同步中止後，仍會匯入最近玩過的歌曲紀錄
+      - 官方網站未回傳的難度紀錄，改天再同步時會接著匯入

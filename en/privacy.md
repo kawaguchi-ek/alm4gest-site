@@ -62,12 +62,13 @@ The Web Version does not collect crash information, usage information, advertisi
 These records are used to count how many times, and by how many people, each screen and page was viewed.
 
 1. The records are sent to a server managed by the Operator. They are not sent to Google Analytics or to advertising companies.
-2. Only the names of screens and pages are recorded. What you opened in them (such as a particular chart, friend, or score attack) and the codes in shared links are not recorded. The records are not linked to your player code, player name, or friend code.
+2. As for what you viewed, only the name of the screen or page is recorded. What you opened in them (such as a particular chart, friend, or score attack) and the codes in shared links are not recorded. The records are not linked to your player code, player name, or friend code.
 3. Your IP address is used only to determine your country and to prevent large numbers of requests in a short time. It is not stored.
 4. The random number is replaced if it is not used for 90 days. For connections from the European Economic Area, the United Kingdom, and Switzerland, and for connections whose country is unknown, no number is created and only the number of views is counted.
-5. You can stop measurement at any time. When you do, the number is deleted and no further records are sent. In a browser, this applies only to the site and the browser in which you stopped it.
+5. You can stop measurement at any time. When you do, the number stored on your device or in your browser is deleted and no further records are sent. Records sent before you stopped are kept for the period in section 10. In a browser, this applies only to the site and the browser in which you stopped it.
    You can stop it with the button below on our website, in the settings of the mobile app and the Web Version, and at the bottom of our product page. If you view the product page in Safari, measurement starts again if you do not open the page for 7 days.
-6. In the mobile app and the Web Version, recording starts with the version that lets you stop measurement in the settings.
+   Measurement starts again if you delete cookies or other site data, or if you do not open our website or the Web Version for 400 days. If that happens, please stop it again.
+6. In the mobile app and the Web Version, recording starts with the version that lets you stop measurement in the settings. On our product page, recording starts once the button to stop measurement is available at the bottom of the page.
 
 <button type="button" class="pv-toggle" hidden data-pv-stop="Stop measurement" data-pv-start="Resume measurement"></button>
 

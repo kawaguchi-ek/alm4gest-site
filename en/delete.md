@@ -58,6 +58,7 @@ We delete the data within a reasonable period after receiving your request and r
 - Data tied to the identifier in your request is deleted from the server.
 - Statistics already aggregated so that no individual can be identified (per-chart average scores, clear rates, and similar) cannot be traced back to the original data, so they are not covered.
 - Usage information (Google Analytics for Firebase) is not linked to your player code, so we cannot delete it for an individual user. It is deleted automatically once Google's retention period has passed.
+- We cannot delete page view records for an individual user, because we cannot tell whose they are. They are deleted automatically once the period in section 10 of the privacy policy has passed.
 - Records that friends imported to their own devices while you were friends remain on those devices.
 
 See the [privacy policy](/en/privacy) for the full details.

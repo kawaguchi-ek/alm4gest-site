@@ -20,4 +20,6 @@ PID=$!
 trap 'kill $PID 2>/dev/null; wait $PID 2>/dev/null || true' EXIT
 for _ in $(seq 1 60); do curl -fs "http://127.0.0.1:$PORT/" >/dev/null 2>&1 && break; sleep 1; done
 curl -fs "http://127.0.0.1:$PORT/" >/dev/null || { echo "サイトを組めませんでした"; cat "$DEST.log"; exit 1; }
+# 閲覧の計測の台本が無いページを公開しない（数えられないページが黙って増えるため）
+python3 "$SITE/_tools/pv/check_pages.py" "$DEST"
 NODE_PATH="$PW_DIR" node "$SITE/_tools/release_note/check_layout.cjs" "http://127.0.0.1:$PORT" "$ID" "$OUT"

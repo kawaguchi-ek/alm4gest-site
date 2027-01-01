@@ -1,5 +1,265 @@
 # リリースノートの正本。X の告知（8/21 アップデート予告①〜⑦・公開時の投稿）の事実を、機能ごとに整理し直して書く。
 # 1項目 = 右の枠に出す画面1つ。画像・動画は site.release_media_base/<id>/ に置く。
+- id: "v1-5-1"
+  kind: release
+  version: "1.5.1"
+  date: "2027-01-01"
+  ja:
+    title: "成長の目標に「必達」「理想」を追加しました"
+    sections:
+      - heading: "成長の目標"
+        items:
+          - title: "目標を3段階で設定可能にしました！"
+            desc: "目標設定の際、「最低限ここまでは達成したい（必達）」「ここまで達成できたら嬉しい（理想）」の2つを設定できるようにしました！"
+            list:
+              - "目標の設定画面にある「＋ 必達」「＋ 理想」から追加できます（片方だけでも設定できます）"
+              - "進捗バー・半円ゲージ・グラフで、次の段階までの残りや計画に対する進捗を確認できます"
+              - "各段階を達成した日付も記録されます"
+              - "iPhoneのウィジェットや、フレンドに公開するプロフィールにも反映されます"
+            media: {type: video, src: 270101-v151goal.mp4, poster: 270101-v151goal.jpg}
+      - heading: "課題・ビンゴ"
+        items:
+          - title: "単曲VFやフレアスキルなどを目標に設定"
+            desc: "課題やビンゴで、スコアやクリアランプだけでなく、各機種の以下の指標を目標に設定できるようにしました。\n「＋」「−」で、その譜面で実際に達成できる値を選べます。また、目標値に到達するために必要なクリアランプとスコアの組み合わせも確認できます。"
+            list:
+              - "[SDVX] 単曲VF"
+              - "[DDR] フレアスキル"
+              - "[GITADORA] 曲別Skill"
+              - "[POPN] クラスポイント"
+              - "[IIDX] ノーツレーダー"
+            media: {type: video, src: 270101-v151value.mp4, poster: 270101-v151value.jpg}
+      - heading: "スコアタ"
+        items:
+          - title: "課題曲と自己ベストの表示を改善"
+            list:
+              - "スコアタを開くと、すべての課題曲と自分の自己ベストが表示されるようにしました"
+              - "リザルトの登録後や、別の画面から戻った時も、元のスクロール位置を維持します"
+              - "課題曲が多いスコアタでも、スムーズにスクロールできるようにしました"
+            media: {type: video, src: 270101-v151submit.mp4, poster: 270101-v151submit.jpg}
+      - heading: "フレーム(AP)"
+        items:
+          - title: "APの獲得条件を見直し"
+            desc: "毎日プレーできない方でもAPを貯めやすくなるよう、ミッションを見直しました！"
+            list:
+              - "デイリー・ウィークリーミッションを統合し、1日あたりの上限を撤廃しました（1週間で最大400AP）"
+              - "課題・ビンゴ・スコアタ・いいね・Tier表の取り込みによるAP獲得には上限がありません"
+              - "各ミッションを押すと、対象の機能を開けるようにしました"
+            media: {type: video, src: 270101-v151ap-ap.mp4, poster: 270101-v151ap-ap.jpg}
+      - heading: "手動記録"
+        items:
+          - title: "手入力した記録と公式の記録を別々に管理"
+            desc: "手入力した記録が、公式サイトとの同期で上書きされないようにしました。\n※過去の同期で上書きされた手入力の記録は復元できません。お手数ですが、再度入力をお願いします。"
+            list:
+              - "楽曲一覧には成績の良い方を表示し、楽曲詳細では両方の記録を確認できます"
+              - "手入力した記録を削除すると、同期した記録に戻ります"
+              - "[SDVX] EX SCOREも手入力できるようにしました"
+            media: {type: video, src: 270101-v151manual.mp4, poster: 270101-v151manual.jpg}
+      - heading: "軽微な改善と修正"
+        items:
+          - title: "機能改善"
+            list:
+              - "フレンドの検索・申請を高速化し、検索結果に同じ人が重複して表示されないようにしました"
+              - "フレンドの勝敗から楽曲一覧を開いた後、元のスクロール位置に戻れるようにしました"
+              - "手動記録の曲検索で、文字入力中に画面が固まらないようにしました"
+          - title: "不具合修正"
+            list:
+              - "[DDR] 公式サイトの変更により、8月23日以降の総プレー回数を取得できていなかった不具合を修正しました。取得できなかった期間のクレジット数は、プレーした曲数から推計し、「約」を付けて表示します"
+              - "同期中にページの読み込みが完了する前に取得処理が進み、同期が止まることがある不具合を修正しました"
+              - "スコアタへの参加直後に画面を閉じると、参加のマークが付かないことがある不具合を修正しました"
+              - "プロフィールからのフレンド申請時に、ライバルの指定が反映されないことがある不具合を修正しました"
+              - "iPhone Duoを開いた状態で起動すると、画面が真っ暗になることがある不具合への対策を行いました"
+  en:
+    title: "Growth goals now have “Base” and “Stretch”"
+    sections:
+      - heading: "Growth goals"
+        items:
+          - title: "Set a goal in three stages!"
+            desc: "You can now add two more levels to a goal: the least you want to reach (Base) and what you'd be thrilled to reach (Stretch)!"
+            list:
+              - "Add them with “+ Base” and “+ Stretch” in goal settings (just one is fine too)"
+              - "The bar, gauge and graph show what's left to the next stage and your progress against the plan"
+              - "The date you reach each stage is saved"
+              - "Also shown in the iPhone widget and on your profile for friends"
+            media: {type: video, src: 270101-v151goal.mp4, poster: 270101-v151goal.jpg}
+      - heading: "Challenges and Bingo"
+        items:
+          - title: "Set Song VF, Flare Skill and more as targets"
+            desc: "In challenges and Bingo, you can now set the following values for each game as targets, not just scores and clear lamps.\n\nUse “+” and “−” to pick from values you can actually get on that chart. You can also see which clear lamp and score combinations reach the target."
+            list:
+              - "[SDVX] Song VF"
+              - "[DDR] Flare Skill"
+              - "[GITADORA] Song skill"
+              - "[POPN] Class points"
+              - "[IIDX] NOTES RADAR"
+            media: {type: video, src: 270101-v151value.mp4, poster: 270101-v151value.jpg}
+      - heading: "Score Attack"
+        items:
+          - title: "Songs and personal bests at a glance"
+            list:
+              - "Opening a Score Attack now shows all of its songs along with your personal bests"
+              - "Your scroll position is kept after you add a result or come back from another screen"
+              - "Scrolling is now smooth even in Score Attacks with many songs"
+            media: {type: video, src: 270101-v151submit.mp4, poster: 270101-v151submit.jpg}
+      - heading: "Frame (AP)"
+        items:
+          - title: "New ways to earn AP"
+            desc: "We reworked the missions so that AP is easier to earn even if you can't play every day!"
+            list:
+              - "Daily and weekly missions are now combined, and the daily limit is gone (up to 400 AP per week)"
+              - "There is no limit on AP from challenges, Bingo, Score Attack, likes and tier list imports"
+              - "Tap a mission to open the feature it's about"
+            media: {type: video, src: 270101-v151ap-ap.mp4, poster: 270101-v151ap-ap.jpg}
+      - heading: "Manual records"
+        items:
+          - title: "Manual and official records kept apart"
+            desc: "Syncing with the official site no longer overwrites records you entered by hand.\n\nNote: Records already overwritten by a past sync can't be restored. Sorry for the trouble, but please enter them again."
+            list:
+              - "The song list shows the better one, and song details show both"
+              - "Delete a manual record to go back to the synced one"
+              - "[SDVX] EX SCORE can be entered too"
+            media: {type: video, src: 270101-v151manual.mp4, poster: 270101-v151manual.jpg}
+      - heading: "Minor improvements and fixes"
+        items:
+          - title: "Improvements"
+            list:
+              - "Friend search and friend requests are now faster, and the same person no longer appears twice in search results"
+              - "After opening the song list from a friend's win/loss record, you now return to where you were scrolled"
+              - "The screen no longer freezes while you type in the song search for manual records"
+          - title: "Bug fixes"
+            list:
+              - "[DDR] Fixed total play counts not being fetched since August 23 because of a change to the official site. Credits for the missing period are estimated from the number of songs you played and shown with “~”"
+              - "Fixed syncs sometimes stopping because the app moved on before a page had finished loading"
+              - "Fixed the joined mark sometimes not appearing when you closed the screen right after joining a Score Attack"
+              - "Fixed the rival setting sometimes not being applied when you sent a friend request from a profile"
+              - "Added a countermeasure for the screen sometimes going black when the app is launched with iPhone Duo open"
+  ko:
+    title: "성장 목표에 ‘최소’와 ‘도전’을 추가했습니다"
+    sections:
+      - heading: "성장 목표"
+        items:
+          - title: "목표를 3단계로 설정할 수 있게 되었습니다!"
+            desc: "목표를 설정할 때 ‘적어도 여기까지는 달성하고 싶다(최소)’, ‘여기까지 달성하면 기쁘겠다(도전)’ 두 가지를 더 설정할 수 있게 되었습니다!"
+            list:
+              - "목표 설정 화면의 ‘+ 최소’ ‘+ 도전’에서 추가할 수 있습니다 (한쪽만 설정할 수도 있습니다)"
+              - "진행 바·반원 게이지·그래프에서 다음 단계까지 남은 양과 계획 대비 진행 상황을 확인할 수 있습니다"
+              - "각 단계를 달성한 날짜도 기록됩니다"
+              - "iPhone 위젯과 친구에게 공개하는 프로필에도 반영됩니다"
+            media: {type: video, src: 270101-v151goal.mp4, poster: 270101-v151goal.jpg}
+      - heading: "과제·빙고"
+        items:
+          - title: "곡별 VF나 플레어 스킬 등을 목표로 설정"
+            desc: "과제와 빙고에서 스코어나 클리어 램프뿐 아니라 기종별로 다음 지표를 목표로 설정할 수 있게 되었습니다.\n\n‘+’ ‘−’로 그 채보에서 실제로 달성할 수 있는 값을 고를 수 있습니다. 목표치에 도달하는 데 필요한 클리어 램프와 스코어의 조합도 확인할 수 있습니다."
+            list:
+              - "[SDVX] 곡별 VF"
+              - "[DDR] 플레어 스킬"
+              - "[GITADORA] 곡별 Skill"
+              - "[POPN] 클래스 포인트"
+              - "[IIDX] NOTES RADAR"
+            media: {type: video, src: 270101-v151value.mp4, poster: 270101-v151value.jpg}
+      - heading: "스코어 어택"
+        items:
+          - title: "과제곡과 자기 베스트 표시 개선"
+            list:
+              - "스코어 어택을 열면 모든 과제곡과 내 자기 베스트가 표시됩니다"
+              - "리절트를 등록한 뒤나 다른 화면에서 돌아왔을 때도 원래 스크롤 위치가 유지됩니다"
+              - "과제곡이 많은 스코어 어택에서도 부드럽게 스크롤할 수 있습니다"
+            media: {type: video, src: 270101-v151submit.mp4, poster: 270101-v151submit.jpg}
+      - heading: "프레임(AP)"
+        items:
+          - title: "AP 획득 조건 개편"
+            desc: "매일 플레이하지 못하는 분도 AP를 모으기 쉽도록 미션을 개편했습니다!"
+            list:
+              - "데일리·위클리 미션을 하나로 합치고 하루 상한을 없앴습니다 (1주일에 최대 400AP)"
+              - "과제·빙고·스코어 어택·좋아요·티어표 가져오기로 얻는 AP에는 상한이 없습니다"
+              - "각 미션을 누르면 해당 기능을 열 수 있습니다"
+            media: {type: video, src: 270101-v151ap-ap.mp4, poster: 270101-v151ap-ap.jpg}
+      - heading: "수동 기록"
+        items:
+          - title: "직접 입력한 기록과 공식 기록을 따로 관리"
+            desc: "직접 입력한 기록이 공식 사이트 동기화로 덮어써지지 않게 했습니다.\n\n※ 과거의 동기화로 이미 덮어써진 수동 기록은 복원할 수 없습니다. 번거로우시겠지만 다시 입력해 주세요."
+            list:
+              - "악곡 목록에는 성적이 좋은 쪽이 표시되고, 곡 상세에서는 두 기록을 모두 확인할 수 있습니다"
+              - "직접 입력한 기록을 삭제하면 동기화한 기록으로 돌아갑니다"
+              - "[SDVX] EX SCORE도 직접 입력할 수 있습니다"
+            media: {type: video, src: 270101-v151manual.mp4, poster: 270101-v151manual.jpg}
+      - heading: "소소한 개선과 수정"
+        items:
+          - title: "기능 개선"
+            list:
+              - "친구 검색과 신청을 더 빠르게 하고, 검색 결과에 같은 사람이 중복으로 표시되지 않게 했습니다"
+              - "친구와의 승패에서 악곡 목록을 연 뒤 원래 스크롤 위치로 돌아갈 수 있게 했습니다"
+              - "수동 기록의 곡 검색에서 글자를 입력하는 동안 화면이 멈추지 않게 했습니다"
+          - title: "오류 수정"
+            list:
+              - "[DDR] 공식 사이트 변경으로 8월 23일 이후의 총 플레이 횟수를 가져오지 못하던 문제를 수정했습니다. 가져오지 못한 기간의 크레딧 수는 플레이한 곡 수로 추정해 ‘약’을 붙여 표시합니다"
+              - "동기화 중 페이지를 다 불러오기 전에 다음 처리로 넘어가 동기화가 멈추는 경우가 있던 문제를 수정했습니다"
+              - "스코어 어택에 참가한 직후 화면을 닫으면 참가 마크가 붙지 않는 경우가 있던 문제를 수정했습니다"
+              - "프로필에서 친구 신청을 할 때 라이벌 지정이 반영되지 않는 경우가 있던 문제를 수정했습니다"
+              - "iPhone Duo를 펼친 상태로 앱을 시작하면 화면이 까맣게 되는 경우가 있던 문제에 대한 대책을 적용했습니다"
+  zh:
+    title: "成長目標新增「必達」與「理想」"
+    sections:
+      - heading: "成長目標"
+        items:
+          - title: "目標可以分成3個階段設定了！"
+            desc: "設定目標時，現在可以再加上「至少想達成到這裡（必達）」與「能達成到這裡會很開心（理想）」這兩項！"
+            list:
+              - "可從目標設定畫面的「＋ 必達」「＋ 理想」新增（也可以只設定其中一項）"
+              - "可在進度條・半圓量表・圖表中查看距離下一階段還差多少，以及相對於計畫的進度"
+              - "達成各階段的日期也會記錄下來"
+              - "也會反映在iPhone的小工具，以及向好友公開的個人檔案中"
+            media: {type: video, src: 270101-v151goal.mp4, poster: 270101-v151goal.jpg}
+      - heading: "課題・賓果"
+        items:
+          - title: "可將單曲VF、FLARE SKILL等設為目標"
+            desc: "在課題與賓果中，除了分數與通關燈之外，現在也能將各機種的以下指標設為目標。\n\n可用「＋」「−」選擇該譜面實際能達成的數值，也能查看達到目標值所需的通關燈與分數組合。"
+            list:
+              - "[SDVX] 單曲VF"
+              - "[DDR] FLARE SKILL"
+              - "[GITADORA] 單曲Skill"
+              - "[POPN] Class點數"
+              - "[IIDX] NOTES RADAR"
+            media: {type: video, src: 270101-v151value.mp4, poster: 270101-v151value.jpg}
+      - heading: "分數挑戰"
+        items:
+          - title: "改善指定曲與個人最佳的顯示"
+            list:
+              - "開啟分數挑戰後，會顯示所有指定曲與自己的個人最佳"
+              - "登錄成績後，或從其他畫面返回時，都會保持原本的捲動位置"
+              - "指定曲較多的分數挑戰也能順暢捲動"
+            media: {type: video, src: 270101-v151submit.mp4, poster: 270101-v151submit.jpg}
+      - heading: "頭像框(AP)"
+        items:
+          - title: "調整AP的取得條件"
+            desc: "為了讓無法每天遊玩的玩家也能更輕鬆地累積AP，我們重新調整了任務！"
+            list:
+              - "將每日與每週任務合併，並取消每日上限（1週最多400AP）"
+              - "透過課題・賓果・分數挑戰・讚・匯入Tier表取得的AP沒有上限"
+              - "點選各任務即可開啟對應的功能"
+            media: {type: video, src: 270101-v151ap-ap.mp4, poster: 270101-v151ap-ap.jpg}
+      - heading: "手動記錄"
+        items:
+          - title: "手動輸入的紀錄與官方紀錄分開管理"
+            desc: "手動輸入的紀錄不會再因為與官方網站同步而被覆蓋。\n\n※過去同步時已被覆蓋的手動紀錄無法復原。不好意思，請重新輸入。"
+            list:
+              - "樂曲列表會顯示成績較好的一方，樂曲詳情則可查看兩種紀錄"
+              - "刪除手動輸入的紀錄後，會恢復為同步的紀錄"
+              - "[SDVX] EX SCORE也可以手動輸入了"
+            media: {type: video, src: 270101-v151manual.mp4, poster: 270101-v151manual.jpg}
+      - heading: "細部改善與修正"
+        items:
+          - title: "功能改善"
+            list:
+              - "加快好友的搜尋與申請，搜尋結果也不再重複顯示同一個人"
+              - "從與好友的勝負開啟樂曲列表後，可回到原本的捲動位置"
+              - "在手動記錄的曲目搜尋中輸入文字時，畫面不再停住"
+          - title: "問題修正"
+            list:
+              - "[DDR] 修正因官方網站變更，自8月23日起無法取得總遊玩次數的問題。未能取得期間的投幣數，會依遊玩的曲數推算，並加上「約」顯示"
+              - "修正同步時頁面尚未載入完成就繼續處理，導致同步有時中斷的問題"
+              - "修正參加分數挑戰後立即關閉畫面時，有時不會顯示參加標記的問題"
+              - "修正從個人檔案送出好友申請時，對手的指定有時不會反映的問題"
+              - "針對在展開狀態的iPhone Duo上啟動時，畫面有時會全黑的問題採取了對策"
 - id: "v1-4-8"
   kind: release
   version: "1.4.8"
